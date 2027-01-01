@@ -1,39 +1,41 @@
-# Complete invitation by event
+# Guest journeys by event
 
-Use the matching sequence to scope a complete one-page guest experience before code. Combine or reorder sections when that helps the guest, and take event-specific exclusions from the brief. Put the date and main action near the start, make the address or joining instructions easy to find, and give guests a clear end state after responding. For multiple venues, sessions or audiences, group related details in the same landing page. Keep source data in a single editable place.
+Before design, map each applicable need to a named section, actual supplied facts and one clear guest action where needed. Typical sections may be combined if all their purposes remain apparent. Track missing facts as open items. Use invented details only for an explicitly fictional sample. Keep requested event copy, landing page behavior and calendar data tied to one editable source.
 
 ## Wedding
 
-1. **Opening and invitation.** Stage a theme-specific reveal that lands on the couple's names, the wedding date and their welcome. Include a quick path to the response form. Personalize the greeting when guest data is supplied.
-2. **Date and program.** Show the confirmed date and start time prominently. Give the day a readable form, such as a calendar insert, printed date or marked page. Use the brief's actual milestones, for example guest arrival, ceremony, dinner and party. Make different times or locations easy to distinguish. Include an add-to-calendar action for a confirmed event.
-3. **Venue and arrival.** Show the place name and complete address as selectable text with a working directions link. When ceremony and reception differ, give each its own name, address, time and directions. Add entrance, parking, transfer and accessibility information when supplied and useful.
-4. **Guest guidance.** Include the agreed dress code when specified. Use a clear description of dress formality, textures or approved colors, with readable color names alongside swatches. Include gift preferences, information about children, menu notes or accommodation when they answer real guest questions.
-5. **RSVP and closing.** Present a visible response deadline when provided, name and attendance options, and a clear result after responding. Add number of guests, companion eligibility, menu or allergy information only if the couple needs it. Finish with a short personal sign-off and an organizer contact if approved. Use couple photos or a short story where supplied or requested.
+| Guest need | First completed version |
+| --- | --- |
+| Open and recognize the invitation | Dedicated closed entrance, transitioned hero with the couple's names and occasion, a personal welcome in their voice and a straight path to RSVP |
+| Know the date and anticipate the day | A visible, designed date composition or monthly grid with the wedding day unmistakably marked. For a confirmed future wedding, show a themed countdown unless excluded. Show plain date, time and zone and an add-to-calendar action |
+| Understand the program | Actual arrival, ceremony, celebration and closing times where supplied. Give differing locations their own times and directions. Use a designed visual format for the schedule with legible labels |
+| Find the place | Name, address as selectable text and functional link to the actual destination. Include confirmed entrance, parking, transfer or accessibility details when useful |
+| Dress and plan | An identifiable dress-code section when specified. Use actual attire guidance, names for colors and visual material or outfit references appropriate to the brief. Add any applicable gift, children, accommodation or menu instructions |
+| Feel included and reply | A story, gallery or short note from the hosts when there is suitable material. Obvious RSVP action, deadline, appropriate fields and completion state. Give the page a personal ending with approved contact details where available |
+
+A visual date treatment serves the guest on the page. Downloading a calendar file is a separate function. For a future confirmed event, derive the countdown from the real event instant in the event time zone. At or after zero, show a meaningful finished state. Avoid negative values, shifting widths or screen-reader announcements every second. Verify the displayed date, marked calendar cell, countdown target and export use the same event data. Calculate actual locale and time-zone behavior, including any offset change between review and event. Avoid inventing an end time.
 
 ## Gender reveal
 
-1. **Opening and invitation.** Introduce the parents and the occasion with an original visual mystery. Keep the surprise independent of opening the invitation. Build anticipation with neutral cues or balanced imagery and keep the result out of public assets, metadata and client data before the reveal.
-2. **Date and how to join.** Place the date, time and time zone where guests can find them quickly. Add the event to the calendar when confirmed. For an in-person event, display the venue, address and directions. For an online or hybrid reveal, add the approved stream link or confirmed joining instructions and identify times clearly.
-3. **Program and prediction.** Show confirmed arrival, any shared activity and the reveal moment. A themed prediction can be an optional interaction with its own selected or saved state. Keep it independent of attendance confirmation. Show vote totals only if valid data and permission are available. Apply a dress code, messages to the parents or gift guidance where the brief calls for them.
-4. **RSVP and closing.** A short form for name, attendance and any useful optional message fits most briefs. Include a deadline where supplied. For an online-only event with no attendance collection, use the agreed joining action as the main CTA and make any wish or prediction secondary. Close with a message from the hosts or practical instructions for the day.
+1. Give an original neutral invitation entrance. The opening itself must not reveal the private result. Keep that result out of public source, payloads, images, metadata and previews until the authorized reveal.
+2. Show confirmed date, time, zone, venue and route, or approved joining instructions for online or hybrid attendance. Add calendar and countdown if useful for the brief.
+3. Map arrival and reveal timing. A prediction can be an independent optional interaction with clear rules, alternate input and a saved state. Use valid data and permission before displaying group totals.
+4. Include applicable dress, gift or family notes and RSVP, or a joining action when attendance is not collected. End in the hosts' voice.
 
 ## Birthday
 
-1. **Opening and invitation.** Introduce the celebrant, the party theme, the date and a personal invitation. Present age where requested. Translate the theme into the action itself, such as opening a party object or a short character scene.
-2. **Date, place and plan.** Give date and start time a style-specific treatment, with add-to-calendar and a visible venue, address and directions. Show an end time when confirmed and useful. Use a program that suits the occasion, such as arrival, dinner, music and cake for adults, or arrival, activities, cake and pickup for a children's party.
-3. **Practical details.** For adults, use agreed dress code, guest entry instructions, gift notes or a program when useful. For children, prioritize adult accompaniment, pickup details, age guidance and food constraints where supplied. A gallery, ticket, interactive candle or illustrated character scene can support the theme if it serves the invitation.
-4. **RSVP and closing.** Ask for the guest or parent name, attendance and only the required party size, children or adults count, and dietary or other notes. Use the supplied deadline. Close in the celebrant's voice or with a warm sign-off from the family and an approved contact when needed.
+1. Open on something personal to the celebrant or theme. Show who is celebrating, when and where; show age where requested. Include calendar and a themed date treatment for a confirmed event.
+2. Present the actual plan. For a child's party include arrival, adult accompaniment and pickup details where supplied. For an adult's party include known entry instructions, dress code or timings where useful.
+3. Offer a compact parent or guest RSVP with the confirmed deadline and only the necessary party size, dietary or other fields. A playful optional interaction should leave essential info accessible at any time after entry.
 
 ## Corporate event
 
-1. **Opening and invitation.** Show the event name, organizer, who is invited, purpose, date and primary registration action. Build the opening around a campaign object, brand material, venue or gesture appropriate to the event. Keep approved logos and brand styling when supplied.
-2. **Program and arrival.** List confirmed times and topics in a readable sequence. Include speakers or activities only if confirmed. Offer the confirmed venue, address, directions and access details, or the approved online entry and time zone. Make arrival windows, check-in requirements and separate sessions easy to distinguish.
-3. **Guest details.** Include the applicable dress code, access or accessibility guidance, check-in, transport, meal or language details. Use an approved point of contact for practical questions.
-4. **Registration and closing.** Collect only what the organizer needs, such as attendee name, attendance and session choice. Include the supplied deadline and any agreed capacity or eligibility rules. Show a clear result and next step. For an event that needs no form, use the approved joining or calendar action.
+1. Use a guest-triggered entrance that interprets a project theme, organization’s approved material or venue with appropriate formality. In the hero identify the organizer as approved, purpose, date and main registration action.
+2. Show actual sessions, speakers where confirmed, time, time zone, venue address and directions or approved online entry. Explain access, check-in, transport or audience rules where relevant.
+3. Collect only details the organizer needs. Provide session choice, capacity, deadline and eligibility if agreed. Make successful registration and next steps clear. If registration is out of scope, use the calendar or joining action.
 
-## Shared guest actions
+## RSVP and guest actions
 
-- Keep the card, date labels, timer if used and downloaded calendar entry aligned with one confirmed date and time source. Visual date treatments can vary between events. Verify the calendar payload and time zone using confirmed information, with no invented duration. Keep the event date available as plain, readable text even with a visual calendar.
-- Check that directions lead to the stated venue, with the address available even if the map fails. For online events, check joining instructions or confirmed links instead. Any unavailable venue or stream detail is an open item for review. An invented address, pretend destination or dead CTA cannot stand in for it.
-- Give every requested form labeled controls, understandable validation and a clear response state. Reveal extra fields only when relevant to the current answer, such as a meal choice for an attending guest. Let a failed submission keep useful input and offer a retry. Prevent duplicate sends during a pending request. Confirm success only once the response is saved, with a clear distinction between local test data and delivery to the organizer. Follow the development reference for live integrations.
-- For another event, choose the closest guest journey and adapt the program, logistics and response to that occasion. A full invitation answers who is inviting, what is happening, when and how to join, what guests need to know and how to respond. Keep the layout and component count flexible.
+- Collect only relevant information. A decline hides meal, guest or other attendance-only fields when appropriate. Independent choices, such as prediction and attendance, have separate states.
+- Label controls and errors and preserve useful input on failure. Block duplicate writes while pending. Confirm success after the actual save and use honest copy about where the response went. For first local review with browser storage, state that the response was stored locally. Provide an edit path if requested or appropriate.
+- Test functional links, including routes and joining instructions against the real destination. Keep date and on-page text useful even when a calendar app, map or outside service is unavailable.

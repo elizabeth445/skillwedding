@@ -1,44 +1,34 @@
-# Motion direction and implementation
+# Entrance, visual pacing and guest interaction
 
-For a full invitation, plan three levels of motion in a few lines: the opening, one moment inside the page and feedback on controls. Give each movement a trigger and a useful end state. For an existing site, use the section that matches the requested work.
+## Opening contract
 
-## Choose an effect from the section
+The root or main welcome address, including a home anchor, displays a complete closed entrance on a fresh visit. Ready, playing and open are distinct states. CTA and object belong to one composition. Make the tappable area generous, use a visible plain-language action label and support Enter or Space. If the object and label both act as the trigger, expose one accessible control. A quiet skip affordance stays available. A link explicitly targeting a guest task such as RSVP can bypass entry. Keep that choice separate from links guests normally receive.
 
-Walk the section map and make these choices yourself when the brief leaves the motion open. Use the examples below as prompts for inventing a scene that fits the current event.
+Storyboard the following beats using the event's actual subject and material. Plan the first and last frames as different compositions.
 
-1. Give each section a job from the guest's point of view. Decide what should be clear first, what can become a memorable detail and what should be instantly usable.
-2. Look for an object, image, word or relationship already present in that section. Choose the idea the guest should see in motion: something unfolds in order, parts come together, a foreground object reveals a detail, or a control visibly changes state. Carry through a material or gesture from the opening where it fits.
-3. Pick the trigger and technique for that idea. An accent coming into view can use a short, one-time reveal. Spatial relationships can use a small difference in layer depth. A sequence can follow reading order. A user action calls for immediate state feedback. Save sustained scroll-linked movement for a moment where following the progress adds something.
-4. Sketch the strongest candidate with its initial view, what moves, what stays still and the final view. If it looks generic, try a different action grounded in the event's material. If it competes with the information or action, move the effect to an adjacent decorative layer or keep that section static. Use the strongest idea without asking for a separate creative decision for each block.
+1. **Ready.** Build a still that reads as a complete invitation object or stage. Use convincing weight, depth, light, foreground and a cue for where to press. Keep the open page out of the initial view and tab order. Match the subject, object scale and camera across the layers that must interact.
+2. **Contact and anticipation.** Respond on activation. A latch takes weight, a fold lifts, or tension builds at the actual press point. Make the cause visible close to the action. Use a brief beat for contact, then let the main movement take its time.
+3. **Change and handoff.** Move parts from their real pivots or through an authored sequence with clear layer order. Compose one recognizable midpoint before the reveal. Carry a shape, framing edge, light or camera movement into the hero when it fits. Hold the hero long enough to read it and focus its meaningful entry point. Avoid double headlines, an unexplained cut and a generic overlay fade as the main action.
 
-When reviewing the page, look for rhythm across sections. A prominent scene can be followed by calm reading space. Ask whether the effect could be dropped unchanged into an unrelated site. If it could, refine at least one of the subject, material, timing or way it hands off to useful content. For controls, judge whether feedback makes the current state easier to recognize.
+For a cinematic entrance, try roughly 2 to 4 seconds from activation to the settled view, then tune the pacing by watching playback. This is a starting range. Cut idle time and keep the skip immediate. If a scene needs depth, use a well-framed push-in, changing foreground scale or occlusion as deliberate parts of the reveal. Keep camera motion restrained around real text.
 
-## Opening
+## Motion through the page
 
-Storyboard three beats before implementing. Establish the first image and action, describe the physical or typographic change, and define the first readable view and its next action. Identify the foreground layers, their order and the part of the picture that must stay clear. Carry one material or gesture into a later section.
+Build clear moments along the guest journey. For a full feature-rich invitation, plan two visibly different motions past entry, placed in meaningful sections, plus one optional guest-driven interaction that adds value. RSVP feedback and ordinary hover belong to basic UI polish. A thin accent line or a repeated fade on blocks cannot carry the motion plan. A brief explicitly requesting quiet motion can use lighter takes with the same coherent design.
 
-- **Curtains or doors.** Gather fabric along a track or swing doors from their outer hinges. Stage the shadows and silhouettes so the invitation appears between the moving pieces.
-- **Construction or cars.** Join a small group of textured blocks around a date, or have an illustrated car roll in and tow the invitation into place. Give contact and settling a readable beat.
-- **Paper or no fixed theme.** Let a letter clear the flap before it passes in front, or let a photo crop open to reveal the hosts' names. Base the composition on the available portrait, stationery material or the event's typography.
+| Guest's moment | Starting point | Keep easy to use |
+| --- | --- | --- |
+| Find and remember the date | Print or assemble the visible calendar, reveal the marked day as the composition settles, or bring a large date into alignment with its month grid | Date, start time and zone are readable immediately. Keep the countdown stable and use a separate download action |
+| Learn who is inviting them | Change between genuine shots, use a measured crop or reveal a supplied story in photo spreads | Text and captions stay readable. Keyboard and touch can operate gallery controls |
+| See the program or learn where to go | Let a thematic physical object unfold the program or open a useful wayfinding view | Native scroll, visible program times, address and route link |
+| Understand dress code or reply | Use staggered garment detail crops, or let a saved RSVP settle into a tasteful confirmation composition | Keep guidance in text, samples noninteractive unless they do something, and confirmation conditional on actual success |
 
-Use original or approved raster art, layered planes, CSS perspective and transforms. Match asset light and perspective, and keep separate the pieces that actually move. A short CSS sequence suits a small scene. Use a single GSAP timeline for tightly timed layers when it helps. Use a short image sequence when surface deformation defines the effect and a small number of planes cannot sell it. Keep optional scene assets out of the path to readable content. Consult the [material reference library](effect-library.md) for a relevant mechanism and keep 3D modeling tools and custom render pipelines out of a standard invitation.
+Use normal scroll, and keep scrolled content and links available without waiting. A guest who scrolls quickly, reverses direction or jumps to a section should see a coherent page. Build pacing with alternating moments of activity and stillness. Use short and immediate state feedback on interactive controls. Omit novelty interactions without a role in the guest experience.
 
-Model the opening as ready, opening and open. Repeated activation during playback keeps one running sequence. An immediate skip and completed playback reach the same open state. Cancel pending motion and remove the departed overlay from pointer interaction and the tab order. After a guest-triggered open or skip, move focus to the revealed content. If assets or scripts fail or motion is reduced, provide immediate access to the readable invitation. A direct link to event details or RSVP should land at its target.
+## Implementation and failure paths
 
-## Scroll moments
+Give each animated property a single owner. Start with CSS and layered original or approved raster images when they can sell the action. Use a timeline for synchronized parts, a short image sequence or original video for deformation that needs it, or 3D only when the shot actually depends on geometry and the project can support it. Use real DOM controls and copy around rich media. Scope preloads to the opening and first useful view, load later art as needed and keep the fallback readable.
 
-- Pick the section with the strongest connection to the event's visual idea. For a textile-led design, fabric swatches might fan into place beside dress guidance. For a stationery-led design, a print-like fold might organize a program. A road-trip theme might reuse the movement of the opening car to reveal a venue photograph. Keep functional information readable throughout.
-- Design one such moment for a new full invitation. Add another only if it creates a different useful effect. For most sections, compose a strong static view. Avoid replay on every scroll pass or sending rows of content through the same generic fade.
-- Prefer a one-time viewport entry for accent layers. Use a scroll-linked timeline when progress along a scene has a clear visual role, keeping ordinary scrolling and anchor navigation intact. Keep important text, links and controls visible while waiting for an observer, asset or timeline. Let deep links and keyboard focus reach the section immediately.
+Allow one opening sequence at a time. Ignore duplicate starts during playback. Complete, skip, interrupted playback and missed end events reach the same usable open state. Cancel active work, remove the foreground from hit testing and focus order, and release scroll locks. For reduced motion, show a distinct static closed entrance with an immediate guest-controlled handoff. If essential scene artwork or JavaScript fails, leave a usable entry and accessible essential details without a blocking overlay. Restore focus deliberately. Respect direct task links. Avoid autoplay sound. Where sound is explicitly requested, use approved material with an obvious mute or play control.
 
-## Feedback on controls
-
-- Give primary buttons and interactive controls immediate visible press, focus and selected feedback where applicable. Use a brief surface or opacity change or a small press transform. Around 120 to 200 ms is a starting point for short visual transitions. Keep focus styling immediate and visible. Start the real action on activation and show loading, success or error as the action changes state.
-- For a dropdown or disclosure, update its semantic state and usability on activation. A short fade or shift may accompany the change. A quick second click must leave it in the latest requested state. Provide keyboard access and restore focus when closing a panel moves focus out of it. Use the same behavior on touch without depending on hover.
-- Animate informational dress-code swatches as decoration. Keep button and selection behavior for choices the guest actually makes, such as attendance, a meal or an event session.
-
-## Build and hand off
-
-- Keep one animation owner per element and property. Coordinate overlapping layers in one timeline or split transforms across nested elements. Prefer named transitions and transform or opacity for motion. Keep stable space for images and text, and remove timelines, observers and event listeners on teardown.
-- Respect `prefers-reduced-motion` for entrance, scroll and controls. Use settled views and non-motion state cues when enabled. Reuse the project's motion tools. If a layered GSAP scene needs specialist help, consult only the relevant chapter of the [GSAP docs](https://gsap.com/docs/v3/GSAP/) or an installed GSAP skill. For targeted timing or interruption review, consult [Emil Kowalski's motion skills](https://github.com/emilkowalski/skills) if helpful.
-- Run the [Chrome motion checks](development-and-release.md#motion-checks-in-chrome) before the first showing and repeat affected checks after changes.
+Verify the choreography and recovery with the [Chrome motion checks](development-and-release.md#motion-checks-in-chrome).

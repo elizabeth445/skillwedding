@@ -1,34 +1,25 @@
 ---
 name: invelisse-invitation-sites
-description: Build and refine Invelisse single-page invitations for weddings, gender reveals, birthdays, corporate events and other celebrations. Use for event briefs, art direction, signature openings, scroll and interaction design, guest actions, local Chrome review and authorized release.
+description: Design and build single-page invitations with a guest-triggered cinematic entrance and a bespoke editorial site for weddings, birthdays, gender reveals and other events. Use for event art direction, scene design, calendar and countdown, guest information, RSVP and local Chrome review.
 ---
 
 # Invelisse invitation sites
 
-Speak Russian with the owner. Default guest-facing copy to Ukrainian and follow the brief when another language is requested. Spell the brand `Invelisse` or use its approved `INVELISSE` wordmark. Avoid U+2014 and U+2013 in all authored text, UI and visual assets. Use headings without final periods.
+Talk to the owner in Russian. Default guest copy to Ukrainian. Use the event's names and voice. Invelisse is the skill name. Add a visible Invelisse wordmark, credit or other branding only when the owner explicitly requests it. Default to one invitation page without a conventional navigation bar, decorative overlines, filler labels or redundant instructions. Avoid U+2014 and U+2013 in authored work. Respect the brief and approved project preferences.
 
-For a new invitation, deliver a complete single-page desktop site at the first review. Guide the guest through one natural scroll. Use a compact in-page link near the opening or a useful section when it saves a guest time. Omit conventional navigation bars and menus. For a scoped edit, preserve the approved design and guest journey and change the requested part. Desktop approval starts the tablet and mobile stage.
+## Direct the experience before building
 
-## Start from the brief
+1. Read the brief, project and matching [event structure](references/event-structures.md). Derive a guest journey and distinguish confirmed facts from creative choices. Ask together about consequential missing facts. Let supplied references inform a specific principle and preserve the distinct identity of this event.
+2. Use [art direction](references/art-direction-and-motion.md) to plan the closed entrance, the revealed hero and the visual turns through the rest of the page. Pitch in a few lines: palette and type roles, the object or image the guest sees, exactly where they press, the physical action and destination, and two moments after the opening. With a defined or delegated direction, proceed after the pitch. When materially open, offer two distinct concepts, recommend one and wait for the choice before producing final art or implementing the design.
+3. Plan production art by role. Give each image a job and produce a consistent shot set. Get core images working at their real crop before polishing motion. Use existing project tools for a scoped edit and preserve approved choices.
 
-- Inspect the project, confirmed facts, approved brand assets and supplied references. Observe composition, type, image treatment and motion in the references. Try Chrome for inaccessible references and flag gaps that affect the work.
-- Read the matching [event structure](references/event-structures.md) before planning the guest journey. Use confirmed facts and ask together about up to three consequential gaps. Keep unconfirmed facts out of guest copy and label fictional inputs at handoff for a requested sample.
-- Use [art direction](references/art-direction-and-motion.md#choose-a-direction) to choose one signature idea rooted in the event. Before building a new invitation, send a [short design proposal](references/art-direction-and-motion.md#present-the-direction-before-building) covering the palette, type and material, opening in three beats, and one moment inside the page.
-- If the brief fixes the visual direction or delegates the choice, state your concept and proceed unless the owner requested approval. If the direction is materially open, present two distinct options, recommend one and wait for the owner's choice before generating final artwork or implementing the design. Prepare the content and guest flows in the meantime.
+## Build the opening, then carry the idea through
 
-## Plan motion as part of the design
+- Give a fresh visit to the main invitation a **dedicated closed entrance** with an inviting focal object and an unmistakable action. The guest activates it. Animate a theme-specific action with anticipation, a readable physical change and a deliberate reveal. The revealed hero has its own composition. A duplicate hero with a backdrop fading off fails. Give immediate input feedback, an accessible skip and a reduced-motion path. Follow the [opening contract](references/motion.md#opening-contract).
+- Make the main page worth exploring in its own right. Use [story and motion](references/motion.md#motion-through-the-page) to design distinct visual turns and a guest interaction beyond entry. A standard full wedding includes a designed date or monthly calendar, a future-event countdown unless excluded, program, venue and directions, a legible dress-code section when supplied, and RSVP. A calendar download is a separate action.
+- Let the people, theme and guest needs determine photos, scene design, text, calendar and section compositions. Use real text, sharp and relevant raster art, purposeful typography and several different formats through the page. Keep rendered SVG, vector graphics and emoji out of guest-facing output. Use the [effect library](references/effect-library.md) as optional prompts for how to invent an action.
 
-For each new full invitation, follow [motion direction](references/motion.md). Design a theme-specific opening with perceptible depth and a clear handoff, at least one meaningful moment during scroll and immediate feedback for interactive controls. Use [how to choose an effect](references/motion.md#choose-an-effect-from-the-section) across the page. Consult the [motion and material reference library](references/effect-library.md) only for the technique you need. Make routine motion decisions independently. For scoped changes, read only the relevant sections.
+## Earn the first showing
 
-Keep the invitation usable when motion is skipped, reduced, interrupted or unavailable. Keep scrolling native and guest actions responsive to fast repeated input.
-
-## Build and review in stages
-
-1. **Desktop.** Include development-only Agentation from the first local run. In actual Chrome, run [desktop acceptance](references/development-and-release.md#desktop-acceptance-pass-before-showing-the-site), including motion, art direction and guest actions. Fix observed defects and verify affected flows before asking the owner for feedback.
-2. **Tablet and mobile.** After desktop approval, follow the [responsive pass](references/development-and-release.md#responsive-pass-after-desktop-approval) for layout, touch, motion and visual QA. Apply the same design review to the adapted page.
-3. **Handoff and release.** Give the local link, verified behavior and any missing facts or blocked checks. Follow [release verification](references/development-and-release.md#prepare-and-release-only-with-authorization) after device approval and authorization.
-
-## Guest-facing standards
-
-- Use clear headings, purposeful copy and visible text labels on important actions. Omit decorative labels above headings, filler copy and badges, decorative arrows and repeated template layouts.
-- Keep names, dates and controls as real text. Use only imagery that passes the [asset review](references/art-direction-and-motion.md#typography-and-imagery). Exclude rendered vectors, SVG icons, flat stock illustrations and emoji from guest-facing output. Give dropdowns the site's visual style, keyboard and touch support, and search for long lists.
+- Include development-only Agentation from the first local run. Open the page in actual Google Chrome, review it as a guest and pass the [visual and behavioral checks](references/development-and-release.md#desktop-acceptance-pass-before-showing-the-site). Review entrance playback at normal speed and the full scroll. Fix weak art direction as well as bugs before sharing the link. An incomplete opening, generic page body or missing promised guest feature is provisional even if its technical checks pass.
+- Share the local desktop link and the actual verification result. Adapt and test tablet and mobile after owner approval of the desktop version, subject to explicit project instructions. Follow the [release workflow](references/development-and-release.md#prepare-and-release-only-with-authorization) when authorized.
