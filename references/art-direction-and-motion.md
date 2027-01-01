@@ -11,6 +11,7 @@ Approaches worth exploring include a full-bleed authored scene, typography integ
 ## Type and writing
 
 - Choose display and reading roles around this event's voice, with a purposeful letter shape and scale. Do not reflexively reuse the previous site's headline family, contrasting italic suffix, left-copy layout or the same beige palette. Let the subject decide. Compose the chosen names, date and headings in the real typeface before coding the whole page.
+- Use characterful sans-serif families by default, selected for the language and concept. Use serif typography only on explicit request. Check licensed local WOFF2 and distinctive rhythm, weight, width and spacing, with text that sounds like the hosts.
 - Verify actual Ukrainian glyphs, including Ґ, Є, І and Ї, line endings, long names and numerical widths. Use licensed fonts and load only needed weights and character subsets. Guard essential type against bad image contrast, collisions and clipping across the agreed review sizes. Keep compact utility copy readable.
 - Give a wedding a personal welcome in the hosts' voice and a closing with substance. Build a story from supplied facts or explicitly fictional demo facts. Keep useful explanatory text, including attire, arrivals and when to reply. Remove placeholder prose, empty boilerplate and captions which repeat their titles. A large heading and a terse label alone cannot carry every section.
 
@@ -20,6 +21,8 @@ Approaches worth exploring include a full-bleed authored scene, typography integ
 - Prefer approved original assets. For missing portraits use requested temporary generated characters, keep identities consistent and disclose replacements at owner handoff. For an essential venue image use a verified photo with permission or choose a different visual device. Label concept material accurately and avoid presenting it as evidence of the real place.
 - Review people, contact points, materials and lighting at final size. For a mechanical entrance verify pivots, shafts, seams and separate moving pieces. Reject artwork with cheap stock poses, deformed hands or equipment, fake lettering, inconsistent perspective, or the same texture stretched across unrelated surfaces. Rasterizing weak imagery does not improve it.
 - Use semantic HTML for guest text and interactive controls. Use original or approved raster images, physical CSS treatment or appropriate motion media for the artwork. Guest-facing SVG, vector illustrations and emoji are excluded. If a purely informational color sample accompanies dress guidance, make it look like a sample rather than a button.
+- Compose backgrounds as part of the scene. Use coherent photographic light, tactile material, intentional color or a layered environment when the concept needs it. Add subtle scroll-linked depth to a dedicated visual layer if it helps the experience. Keep text and controls stable. Avoid random concentric lines, generic gym diagrams, synthetic noise overlays or moving shapes without a role.
+- When the brief supports interactive attire, show clearly posed outfit references and let named color controls change the garment visually. Use the local picker with aligned image variants and verify them in Chrome. Keep skin, faces and lighting consistent. A static palette is appropriate only when no changing outfit was promised.
 
 ## Review the design
 
@@ -32,3 +35,4 @@ Inspect full-size captures of the closed entrance, the revealed hero, the calend
 - **Finish:** check crops, hierarchy, line breaks, negative space, visible focus, controls fitted to the design, and that imagery and words read at real size. Omit proof bars, vendor stamps and unnecessary technical labels.
 
 The specificity and finish checks adapt ideas from [Hallmark](https://github.com/Nutlope/hallmark) (MIT) and Damir Sokolovsky's [Unslop](https://github.com/heydamir/unslop) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+

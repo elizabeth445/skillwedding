@@ -22,11 +22,14 @@ A visual date treatment serves the guest on the page. Downloading a calendar fil
 3. Map arrival and reveal timing. A prediction can be an independent optional interaction with clear rules, alternate input and a saved state. Use valid data and permission before displaying group totals.
 4. Include applicable dress, gift or family notes and RSVP, or a joining action when attendance is not collected. End in the hosts' voice.
 
+Give in-person venue details the same treatment as a wedding, including a selectable address and a real route. Put approved online joining instructions in a clear dedicated section where relevant. The prediction uses named controls with visible chosen states and never invents group vote totals or a public result. Confirm the response deadline and any guest counts needed by the parents.
+
 ## Birthday
 
 1. Open on something personal to the celebrant or theme. Show who is celebrating, when and where; show age where requested. Include calendar and a themed date treatment for a confirmed event.
 2. Present the actual plan. For a child's party include arrival, adult accompaniment and pickup details where supplied. For an adult's party include known entry instructions, dress code or timings where useful.
 3. Offer a compact parent or guest RSVP with the confirmed deadline and only the necessary party size, dietary or other fields. A playful optional interaction should leave essential info accessible at any time after entry.
+4. End with the celebrant or family's own invitation and approved contact when supplied. For adults, an interactive ticket, photo spread or wish scene can carry the theme. For children's parties, show practical pickup and accompaniment guidance before optional play. Keep the venue address and directions distinct from a decorative party illustration.
 
 ## Corporate event
 
@@ -39,3 +42,4 @@ A visual date treatment serves the guest on the page. Downloading a calendar fil
 - Collect only relevant information. A decline hides meal, guest or other attendance-only fields when appropriate. Independent choices, such as prediction and attendance, have separate states.
 - Label controls and errors and preserve useful input on failure. Block duplicate writes while pending. Confirm success after the actual save and use honest copy about where the response went. For first local review with browser storage, state that the response was stored locally. Provide an edit path if requested or appropriate.
 - Test functional links, including routes and joining instructions against the real destination. Keep date and on-page text useful even when a calendar app, map or outside service is unavailable.
+

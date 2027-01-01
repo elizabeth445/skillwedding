@@ -1,0 +1,18 @@
+/* Structural requirements only. Supply an event-specific composition and artwork. */
+[hidden] { display: none !important; }
+.invitation-entrance { position: fixed; inset: 0; z-index: 50; overflow: auto; perspective: 1100px; }
+.scene-object { position: relative; transform-style: preserve-3d; }
+.scene-trigger { touch-action: manipulation; -webkit-tap-highlight-color: transparent; cursor: pointer; }
+.scene-trigger:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+.scene-part { backface-visibility: hidden; }
+.depth-section { position: relative; overflow: clip; }
+.depth-art { pointer-events: none; user-select: none; }
+.outfit-stage { display: grid; }
+.outfit-stage > * { grid-area: 1 / 1; width: 100%; }
+.guest-action { transition: transform 140ms ease, background-color 140ms ease; }
+.guest-action:active { transform: translateY(1px) scale(0.985); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .guest-action { transition: none; }
+  .guest-action:active { transform: none; }
+}

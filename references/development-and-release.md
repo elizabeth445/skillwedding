@@ -3,6 +3,7 @@
 ## Project setup and resources
 
 - Reuse the supplied project and its animation tools. When starting a new project, prefer the local starter if available and group features by meaningful sections. Keep event facts, feature switches and replaceable image paths in one editable place. Keep stills, media and fonts optimized, with real text and controls in the DOM.
+- Use `~/.codex/bin/create-frontend` and `~/Developer/frontend-starter` when available for new independent projects. If the runtime is absent from PATH use `source ~/.codex/bin/frontend-env.sh`. Keep dependencies local. The design direction belongs to the current event. Copy selected local motion modules from the skill and follow their integration contracts.
 - Mount Agentation from the first local run behind the framework's development-only gate. Reuse its setup if present. On an existing non-React site, use a supported local adapter or a separate development mount as needed. Keep feedback local. [Agentation setup](https://www.agentation.com/install)
 - Use local test RSVP data. A local save must say where the response was stored. Keep live responses and integrations out of local review.
 
@@ -31,10 +32,12 @@ Keep temporary captures and optional recordings in a task-specific directory. In
 
 ### Responsive pass after desktop approval
 
-After desktop approval and subject to explicit project instructions, check representative tablet and mobile sizes and a wide desktop pass. Verify touch playback and skip, long names, calendar and guidance readability, fixed overlays, keyboard and pointer alternatives, asset load and scroll behavior. Keep honest notes about skipped checks.
+After desktop approval and subject to explicit project instructions, check 320, 390, 768, 1024 and 1440 px. Verify touch playback and entry alternatives, long names, calendar and guidance readability, fixed overlays, keyboard and pointer alternatives, asset load and scroll behavior. Inspect screenshots at each width and keep honest notes about skipped checks.
 
 ## Prepare and release only with authorization
 
 - Review working tree, staged changes, remote and branch for each authorized guest site push. Include source, lockfiles and legitimate tests or configurations. Exclude local environment values, credentials, caches, builds, temporary QA files and unrelated edits.
 - Use the owner-approved repository, hosting and address. Follow current authorization for Git changes, repository creation, deployment and publication. Preserve branch history and ask separately before destructive operations.
 - Integrate live RSVP delivery only under the approved scope. Keep service credentials server-side. Test with disposable data and show accurately whether a response reached storage or was delivered. Reopen the authorized production URL and verify the guest flow before providing it as live.
+- For guest websites, connect Supabase and Telegram after the initial authorized commit and push when requested. Obtain the agreed site address before deployment. Follow the owner's explicit authorization for subsequent commit, push or deploy operations.
+

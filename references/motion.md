@@ -2,7 +2,7 @@
 
 ## Opening contract
 
-The root or main welcome address, including a home anchor, displays a complete closed entrance on a fresh visit. Ready, playing and open are distinct states. CTA and object belong to one composition. Make the tappable area generous, use a visible plain-language action label and support Enter or Space. If the object and label both act as the trigger, expose one accessible control. A quiet skip affordance stays available. A link explicitly targeting a guest task such as RSVP can bypass entry. Keep that choice separate from links guests normally receive.
+The root or main welcome address, including a home anchor, displays a complete closed entrance on a fresh visit. Ready, playing and open are distinct states. Use one generous semantic button positioned over the recognizable pressable object, with an accessible name and Enter or Space support. A circle added somewhere on the screen must not become an unexplained trigger. Include visible action copy only when it resolves uncertainty, and style it as part of the composition. Keep date, city, long introductions and conspicuous skip instructions out of this closed scene. Offer Escape, reduced-motion entry and an unobtrusive fallback to essential content. A direct guest-task link such as RSVP can bypass entry.
 
 Storyboard the following beats using the event's actual subject and material. Plan the first and last frames as different compositions.
 
@@ -23,12 +23,13 @@ Build clear moments along the guest journey. For a full feature-rich invitation,
 | See the program or learn where to go | Let a thematic physical object unfold the program or open a useful wayfinding view | Native scroll, visible program times, address and route link |
 | Understand dress code or reply | Use staggered garment detail crops, or let a saved RSVP settle into a tasteful confirmation composition | Keep guidance in text, samples noninteractive unless they do something, and confirmation conditional on actual success |
 
-Use normal scroll, and keep scrolled content and links available without waiting. A guest who scrolls quickly, reverses direction or jumps to a section should see a coherent page. Build pacing with alternating moments of activity and stillness. Use short and immediate state feedback on interactive controls. Omit novelty interactions without a role in the guest experience.
+Plan smooth wheel scrolling for a rich desktop invitation, using the local Lenis adapter when compatible. Keep touch scrolling native, and use native scrolling for reduced motion or an already suitable project scroller. Start the scroller after opening. Maintain one animation frame owner and account for anchors, focus and scroll restoration. A guest who scrolls quickly, reverses direction or jumps to a section should see a coherent page. Alternate activity and stillness, and give presses immediate feedback. Use the local scroll recipes for background depth, photo progression or a thematic foreground. Essential content remains in normal flow.
 
 ## Implementation and failure paths
 
-Give each animated property a single owner. Start with CSS and layered original or approved raster images when they can sell the action. Use a timeline for synchronized parts, a short image sequence or original video for deformation that needs it, or 3D only when the shot actually depends on geometry and the project can support it. Use real DOM controls and copy around rich media. Scope preloads to the opening and first useful view, load later art as needed and keep the fallback readable.
+Give each animated property a single owner. Start with CSS and layered original or approved raster images. Use a timeline for synchronized parts or a short original image sequence for necessary deformation. Keep Blender, 3D figurine construction and heavy renderers outside ordinary invitation production. Use real DOM controls and copy around rich media. Scope preloads to the opening and first useful view, load later art as needed and keep the fallback readable. The recipe modules contain working mechanics; adapt their visual art, timing and composition for every project.
 
 Allow one opening sequence at a time. Ignore duplicate starts during playback. Complete, skip, interrupted playback and missed end events reach the same usable open state. Cancel active work, remove the foreground from hit testing and focus order, and release scroll locks. For reduced motion, show a distinct static closed entrance with an immediate guest-controlled handoff. If essential scene artwork or JavaScript fails, leave a usable entry and accessible essential details without a blocking overlay. Restore focus deliberately. Respect direct task links. Avoid autoplay sound. Where sound is explicitly requested, use approved material with an obvious mute or play control.
 
 Verify the choreography and recovery with the [Chrome motion checks](development-and-release.md#motion-checks-in-chrome).
+

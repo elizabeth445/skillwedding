@@ -1,0 +1,4 @@
+interface:
+  display_name: "Сайты-приглашения Invelisse"
+  short_description: "Авторские сайты-приглашения для событий Invelisse"
+  default_prompt: "Используй $invelisse-invitation-sites и создай по моему брифу полноценное десктопное приглашение с тематическим открытием, затем проверь его в Google Chrome."

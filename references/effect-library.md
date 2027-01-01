@@ -1,6 +1,6 @@
 # Opening mechanisms and material studies
 
-Use this as a way to think from subject to action. For a new theme, ask what the hosts handle, wear, make or remember; which part can be pressed, moved or opened; and how that change can deliver the hero. Invent a new mechanism when it fits better. Prefer a specific object with convincing behavior over an external effect chosen for novelty.
+Use this as a way to think from subject to action. For a new theme, ask what the hosts handle, wear, make or remember; which part can be pressed, moved or opened; and how that change can deliver the hero. Invent a new mechanism when it fits better. Start with the runnable code and matching integration contract in [local recipes](recipe-integration.md). Use the world below to direct materials, perspective and movement. A reference URL alone is insufficient implementation guidance.
 
 | Example world | Press point → physical event → invitation |
 | --- | --- |
@@ -30,3 +30,19 @@ For these and novel concepts, test first, contact, peak motion and final positio
 - **Real guest feedback:** shift visual states immediately when a guest changes an answer, toggles a useful disclosure or opens a gallery. Use movement to explain the change. For a saved result only, turn confirmation into a readable part of the event's design. [Motion Accordion](https://motion.dev/examples/react-accordion) · [Kokonut UI Receipt Printer](https://kokonutui.com/docs/cards/receipt-printer)
 
 Read just the relevant entry. Reference shots are inspiration. Use the event's own planned art and verify reuse rights for any asset or code imported.
+
+## Carry the visual world through the page
+
+| Moment | Adaptable mechanism | Guest value |
+| --- | --- | --- |
+| Calendar or date | Program entries settle into an authored month layout; the selected date holds its position | Guests recognize the actual date and can export it |
+| Portrait spread | A photographic crop opens as its foreground moves at a different depth | A coherent visual turn while the welcome stays readable |
+| Dress code | Named palette buttons crossfade aligned garment variants | Guests see what the requested color looks like on clothing |
+| Program | A useful disclosure opens more details below the fixed time and title | The core schedule stays scannable, with optional practical information |
+| Venue | A foreground image clears gently while the address and route stay anchored | Visual arrival at the place and a direct route action |
+| Prediction | Selectable subjects show an immediate selected state with a short material response | A voluntary prediction separate from attendance, with honest saving behavior |
+| Personal story | Photo layers progress through a supplied story using measured depth and crop | Real moments take the place of generic slogans |
+| Closing | The event's main object returns in a quiet resolved state | A personal ending and an obvious path to answer |
+
+Use the recipe picker and its code for mechanics, with semantic native controls for prediction or other choices. A moving background and changing outfits require real prepared art. They cannot be delivered by renaming a CSS class. If an image sequence is needed for cloth deformation, use a short authorized sequence, test loading and provide a still fallback.
+

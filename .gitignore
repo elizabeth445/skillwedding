@@ -1,0 +1,13 @@
+.DS_Store
+.env*
+!.env.example
+node_modules/
+dist/
+*.log
+*.tmp
+*.swp
+__pycache__/
+.cache/
+playwright-report/
+test-results/
+output/
