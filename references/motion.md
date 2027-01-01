@@ -4,6 +4,8 @@
 
 The root or main welcome address, including a home anchor, displays a complete closed entrance on a fresh visit. Ready, playing and open are distinct states. Use one generous semantic button positioned over the recognizable pressable object, with an accessible name and Enter or Space support. A circle added somewhere on the screen must not become an unexplained trigger. Include visible action copy only when it resolves uncertainty, and style it as part of the composition. Keep date, city, long introductions and conspicuous skip instructions out of this closed scene. Offer Escape, reduced-motion entry and an unobtrusive fallback to essential content. A direct guest-task link such as RSVP can bypass entry.
 
+Center the visual silhouette and give the full motion safe space in the viewport. Read [entrance production](entrance-production.md) for material and centering requirements, and the [local recipe options](recipe-integration.md) before building the timeline. When adding fine-pointer parallax to a suspended prop, animate an outer stage layer independently from the contact animation. Stop its pointer owner as soon as guest playback begins and return to neutral for reduced motion.
+
 Storyboard the following beats using the event's actual subject and material. Plan the first and last frames as different compositions.
 
 1. **Ready.** Build a still that reads as a complete invitation object or stage. Use convincing weight, depth, light, foreground and a cue for where to press. Keep the open page out of the initial view and tab order. Match the subject, object scale and camera across the layers that must interact.

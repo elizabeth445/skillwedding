@@ -1,6 +1,10 @@
 /* Structural requirements only. Supply an event-specific composition and artwork. */
 [hidden] { display: none !important; }
 .invitation-entrance { position: fixed; inset: 0; z-index: 50; overflow: auto; perspective: 1100px; }
+.centered-entrance { display: grid; place-items: center; padding: clamp(24px, 6vh, 72px) 24px; }
+.centered-entrance .scene-stage { position: relative; display: grid; place-items: center; width: min(100%, 54rem); margin-inline: auto; }
+.scene-face { backface-visibility: hidden; }
+.scene-face-back { transform: rotateX(180deg); }
 .scene-object { position: relative; transform-style: preserve-3d; }
 .scene-trigger { touch-action: manipulation; -webkit-tap-highlight-color: transparent; cursor: pointer; }
 .scene-trigger:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }

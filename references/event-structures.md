@@ -4,6 +4,8 @@ Before design, map each applicable need to a named section, actual supplied fact
 
 ## Wedding
 
+For weddings with delegated direction, map the [owner's reference sequence and desktop translation](owner-wedding-references.md) to the actual guest needs below. Start from centered closed object, revealed names and personal welcome, date, location or program, practical details, RSVP and closing. Combine or reorder neighboring sections only when it makes the invitation easier to read. A calendar can be a week or full month, marked on the page. Keep the route, program times and form readily visible. Match wishes, dress code, guest chat and coordinator sections to confirmed needs and destinations.
+
 | Guest need | First completed version |
 | --- | --- |
 | Open and recognize the invitation | Dedicated closed entrance, transitioned hero with the couple's names and occasion, a personal welcome in their voice and a straight path to RSVP |

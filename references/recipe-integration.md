@@ -10,13 +10,18 @@ The modules in `assets/motion` are original implementation recipes distributed w
 | Ticket tear, tag or invitation sleeve | `tearTicket` in `opening.js` | Body and stub aligned along the seam, separately authored torn edges and an opening composition |
 | Construction pieces, controlled objects, foliage | `separatePieces` in `opening.js` | A few recognizable pieces with contact shadows. Change paths for assembly or a subject-specific mechanism |
 | Paper flap and card | `liftLetter` in `opening.js` | Real flap hinge, pocket in front, letter behind. The card clears the pocket before its stacking order changes |
+| Real wax closure and a letter | `openSealedLetter` in [material-scenes.js](../assets/motion/material-scenes.js) | Prepared seal and matched flap faces. Calculate `clearance` and `lift` in CSS pixels for the actual card and pocket before playing |
+| Photographic album | `turnAlbumCover` in `material-scenes.js` | Matched cover faces, a stable spine and the revealed spread. Use a Y-rotated back face |
+| Fabric reveal | `drawCurtains` in `material-scenes.js` | A stable rail, independently posed fabric, and optional rear light. Fine-tune the shift to the actual folds |
+| Sleeve and printed portrait | `slidePhotoSleeve` in `material-scenes.js` | Static sleeve and supported lip. Give `clearance` enough distance for the photo to clear before its stacking order changes |
+| Suspended entrance object | `mountPropParallax` in `material-scenes.js` | Fine-pointer tilt on a separate outer carrier. Call its disposer at press, before skipping and when unmounting |
 | Moving photographic environment or image reveal | `mountScrollDepth` in `scroll.js` | An overscanned background, optional foreground and image crop. Select the necessary tracks, keeping text on a stable sibling |
 | Program or calendar entries settling into place | `mountProgram` in `scroll.js` | Actual DOM entries with readable times. Adapt staging and rotation to the concept |
 | Smooth wheel scroll | `mountSmoothScroll` in `scroll.js` | One owner per page, started after opening. Native touch, anchors, reduced-motion handling and disposal |
 | Dress-code outfit preview | `mountOutfitPicker` in `interaction.js` | Aligned approved images with the same people, pose and lighting, actual changed garments, text color names and a status element |
 | Program details or practical questions | `mountDisclosure` in `interaction.js` | A button with `aria-controls`, a matching panel ID, natural content and stable layout |
 
-These are nine mechanisms including scroll smoothing. Expand by changing the image, physical construction and choreography. Choose based on the guest journey. Avoid applying all recipes on one page.
+Expand these mechanisms by changing the image, physical construction and choreography. Choose based on the guest journey. The [centered entrance guide](entrance-production.md) governs the closed composition and source material. Add `.centered-entrance` to the entrance shell, place one `.scene-stage` in it, and size the visible art to preserve the whole opening's motion envelope. The stage is a layout aid; use the actual screenshot to calibrate optical centering. Position supporting copy so it cannot push the object into a side column.
 
 ## Opening wiring
 
@@ -42,13 +47,15 @@ function TicketEntrance() {
   }, []);
   // In the actual page supply aligned ticket art and site-specific styling.
   return <div ref={root}>
-    <section data-entrance hidden className="invitation-entrance">
-      <button type="button" data-open className="scene-trigger" aria-label="Відкрити запрошення">
-        <span data-ticket className="scene-object">
-          <img src="/art/ticket.webp" alt="" />
-          <img data-stub className="scene-part" src="/art/ticket-stub.webp" alt="" />
-        </span>
-      </button>
+    <section data-entrance hidden className="invitation-entrance centered-entrance">
+      <div className="scene-stage">
+        <button type="button" data-open className="scene-trigger" aria-label="Відкрити запрошення">
+          <span data-ticket className="scene-object">
+            <img src="/art/ticket.webp" alt="" />
+            <img data-stub className="scene-part" src="/art/ticket-stub.webp" alt="" />
+          </span>
+        </button>
+      </div>
     </section>
     <main><h1 tabIndex={-1}>Імена пари</h1>{/* Complete event sections */}</main>
   </div>;
@@ -56,6 +63,8 @@ function TicketEntrance() {
 ```
 
 The example shows the integration shape. In production, place each ticket layer in its aligned layout, preload only critical art, add the complete event content and honor asset readiness before mounting. Initialize scroll effects once the revealed layout is visible. Use an idempotent owner for onOpen effects.
+
+For a sealed letter, mount idle parallax only after the still has loaded. Pass a stable surface and independent carrier to `mountPropParallax`. Wrap `build` so it stops idle parallax before constructing the opening timeline. Stop it again in `onOpen` to cover Escape, direct-task bypass and reduced motion, and revert it on cleanup. Use the same visual prop before and after contact. Frame the fully open flap and the rising card at the shortest agreed desktop height.
 
 ## Scroll lifecycle
 

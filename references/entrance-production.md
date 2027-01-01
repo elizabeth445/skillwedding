@@ -1,0 +1,30 @@
+# Centered entrance production
+
+The first viewport is a single scene. Position the main object near the optical center on both axes. Center the visible silhouette, including when an image has transparent margins or uneven weight. Keep supporting copy on the same axis. A subtle instruction can sit below the prop. Split layouts with names in one column and the prop in the other fail the closed-scene check. The hero after opening can use an independent layout.
+
+## Choose and prove the material first
+
+1. Choose the prop from a specific aspect of the event. Compare two different physical actions during concept work and select one. Record its support, contact point, hinge or release, resting state and what comes into view. Plan a safe margin for the entire motion, including the open flap, card, door or curtain on short desktop windows.
+2. Start with an approved real photograph, an original practical capture or an authored photoreal asset. A still or a practical clip should show plausible material grain, edges, imperfect details, reflection, contact shadows and depth. For separate image parts, lock camera position, relative dimensions, facing and the direction of light. Test closed and open poses over the actual background. Use a front and back face for a visible fold, a shadow near the edge and a pocket that masks the card until it clears. Establish what the viewer sees with motion disabled.
+3. Check the object at normal display size in Chrome before animating it. A gradient-filled CSS polygon stack, flat color triangle, vague seal, text pasted into a low-resolution image or cheap outline is insufficient as the primary prop on a realistic brief. CSS can supply spatial transforms, masks and support shadows for recognizable photographic material. If a generated object looks synthetic, use a different production image, an approved real asset or another physically achievable mechanism. Keep typography live in the DOM where guests need to read it.
+4. Animate with one owner for each transform. Keep idle depth subtle and pointer-responsive on a fine pointer, with no perpetual loop. Move the envelope first toward contact, then release the seal, lift its flap and let the card emerge. A gate has fixed hinges and coherent seam light. Fabric stays supported while folds gather. Let one compositional feature bridge to the revealed hero.
+5. Review four frames and playback at normal speed. Check the guest's real click or tap, keyboard activation, rapid re-click, Escape, reduced motion and a missing asset. Keep the action operable and restore focus. A convincing closed still and coherent intermediate frame are required to pass the visual review. Motion tests alone do not qualify the artwork.
+
+## Select the gesture by the event
+
+| Opening concept | Motion and transition | Material or constraint |
+| --- | --- | --- |
+| Wax-sealed correspondence | Press the seal. The closure releases, the fold lifts and the card rises into the revealed composition | Photograph or art-direct the paper, flap faces and relief seal at the same perspective. Do not make the seal split or float without an attachment that explains it |
+| Suspended letter | A tiny degree of pointer tilt or shallow optical drift establishes depth; the object settles on press and the letter opens | One optional idle parallax owner, paused and reset at activation. Still object on touch and with reduced motion |
+| Doorway or garden gate | Pull the latch; a seam admits light, hinged leaves move apart, and the eye follows the opening | Texture and believable weight. Fixed hinges, independent door leaves, a stable arch and a light that comes from behind |
+| Velvet or silk curtain | Activate a tassel or cue; the two drapes gather toward the edges and reveal the setting | Plausible track and folds. Use additional posed layers or a short original clip for pronounced deformation |
+| Album cover | Lift the outer edge; the cover turns on the spine and the first image becomes the hero | A front and back, contact shadow and an intact spine. Hold the reveal long enough to register |
+| Tied invitation | Touch the knot; the wrap loosens toward the actual tails, then the card is revealed | Separate tails and a sensible release. Use believable shortening or a prepared fold sequence for significant fabric change |
+| Invitation ticket | Bend along the perforation and detach the lower or side stub, then bring the ticket forward | A clear seam, matched stock, localized crease and deliberate direction of pull |
+| Presentation box | Activate the clasp; the hinged lid lifts and light reaches a letter, keepsake or portrait | Real depth and occlusion. A steady base and collision-free lid path |
+| Folded program | Lift the folded edge; separately posed panels open into the invitation | Shared fold axes, front and back faces and visible spacing between panels |
+| Sliding photo sleeve | Pull the tab; a printed image passes the sleeve lip and develops into the main portrait | Hold the sleeve in place. Keep the emerging image masked until it clears the opening |
+| Themed assembled object | The guest presses a credible handle or connector and the main pieces separate or settle into a new arrangement | Limited pieces, sharp art, controlled stagger and clear material contact |
+| Coastal keepsake | Lift a paper insert from a small keepsake case or release a thread, then reveal the shoreline portrait | Use the actual behavior of the chosen object. Carry one restrained tide, paper or light detail into the calendar or venue |
+
+Use the original [effect library](effect-library.md) for additional concepts and the [motion recipes](recipe-integration.md) for implementation. Pick one dominant gesture. Choose one or two related moments farther down the invitation with a different tempo, such as background depth, a paced photo sequence or a readable calendar reveal. Include a real guest interaction on a useful element. Motion that hides date or directions, hijacks the wheel or obliges guests to wait earns a revision.

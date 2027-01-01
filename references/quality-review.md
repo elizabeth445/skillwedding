@@ -4,10 +4,11 @@ Use this after the full local desktop is implemented and before sharing it. The 
 
 ## Scene and art
 
-- A fresh visitor recognizes the central object and the press point without reading a paragraph. Inspect actual hit bounds and optical alignment, including negative space in transparent artwork. A round control unrelated to the object, vague concentric lines or generic decorative circles call for redesign.
+- A fresh visitor recognizes the central object and the press point without reading a paragraph. Check the optical center of the visible object against the viewport centerline on the desktop screenshot, including negative space in transparent artwork. Support copy shares this axis. An object parked in a side column, a round control unrelated to the object, or generic decorative circles call for redesign.
 - Date, city, logistics and long copy appear inside the revealed site. Preserve a spare closed scene and an accessible entry path. Inspect at normal speed, not just the final screenshot.
 - The physical action has contact, weight, pivot and clear intermediate positions. Check every layer's crop, stacking, shadow and consistency between frames. Two disks sliding away require a thematic reason and convincing material behavior.
 - Review a clean asset at display size and inspect its crop, alpha edge and background transition. Reject pixelation, repeating texture stamps, thin vector-looking drawings, fake gradients, impossible materials, unintelligible objects and low-information stock imagery. If a supplied cartoon direction calls for stylization, keep it consistent and clear.
+- With motion paused, inspect the opening as a material still life. A realistic envelope needs a readable fold, edges, shadow and credible seal contact. A gate needs wall or frame, static hinges and believable thickness. Inspect the midpoint for layer intersections, glare jumps, crease breaks and cropping off the viewport. If the first frame or any key action reads as a flat mockup, change the art or mechanism and inspect again.
 - Each image and caption contributes to the event. A profession can inspire the entrance without turning the couple's whole story into generic occupational slogans. Confirm the personal story or omit unsupported narrative.
 
 ## Movement after entry
@@ -26,3 +27,5 @@ Click the site's actual controls. Check immediate feedback, coherent transitions
 4. After desktop approval, test 320, 390, 768, 1024 and 1440 px. Check touch, reduced motion, long names and translations, cropping, overlaps, overflow and the actual control hit targets. Run the production build and available lint, types and relevant tests. Keep generated QA output out of Git.
 
 Report the effects actually observed, guest tasks verified and blocked checks. Passing mechanics in the skill's temporary test harness confirms the code paths. It does not establish the visual quality of a future invitation. Every generated site still needs its own Chrome visual pass.
+
+For a wedding, compare the finished desktop to the [owner's reference principles](owner-wedding-references.md). A portfolio-style split hero followed by repeating text-photo rows lacks the expected invitation rhythm. Verify a centered opening, a personal welcome, a legible date treatment, a visible program, an attributable venue or descriptive treatment with directions, suitable practical details and an accessible reply and closing. Follow the brief on optional features.
