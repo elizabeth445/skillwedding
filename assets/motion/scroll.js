@@ -49,3 +49,33 @@ export async function mountSmoothScroll() {
   preference.addEventListener('change', onPreference);
   return dispose;
 }
+
+// Position a decorative carrier inside an empty, sticky travel lane.
+// Waypoints are fractions of available space after subtracting the prop size.
+export function mountJourney({ section, lane, carrier, points }) {
+  if (points.length < 2 || points.some(point =>
+    ![point.x, point.y].every(value => Number.isFinite(value) && value >= 0 && value <= 1)
+  )) throw new Error('Supply at least two waypoints inside the lane');
+
+  const media = gsap.matchMedia();
+  media.add('(prefers-reduced-motion: no-preference)', () => {
+    const pose = point => ({
+      x: () => point.x * Math.max(0, lane.clientWidth - carrier.offsetWidth),
+      y: () => point.y * Math.max(0, lane.clientHeight - carrier.offsetHeight),
+      rotation: point.angle ?? 0,
+    });
+    const route = gsap.timeline({
+      defaults: { ease: 'sine.inOut', duration: 1 },
+      scrollTrigger: {
+        trigger: section, start: 'top top', end: 'bottom bottom',
+        scrub: true, invalidateOnRefresh: true,
+      },
+    });
+    for (let index = 1; index < points.length; index++) {
+      route.fromTo(carrier, pose(points[index - 1]), {
+        ...pose(points[index]), immediateRender: index === 1,
+      });
+    }
+  }, section);
+  return () => media.revert();
+}

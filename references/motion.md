@@ -16,7 +16,7 @@ For a cinematic entrance, try roughly 2 to 4 seconds from activation to the sett
 
 ## Motion through the page
 
-Build clear moments along the guest journey. For a full feature-rich invitation, plan two visibly different motions past entry, placed in meaningful sections, plus one optional guest-driven interaction that adds value. RSVP feedback and ordinary hover belong to basic UI polish. A thin accent line or a repeated fade on blocks cannot carry the motion plan. A brief explicitly requesting quiet motion can use lighter takes with the same coherent design.
+Build clear moments along the guest journey. For each full invitation, plan two visibly different motions past entry, placed in meaningful sections, plus one guest-driven interaction that adds value. RSVP feedback and ordinary hover belong to basic UI polish. A thin accent line or a repeated fade on blocks cannot carry the motion plan. A brief explicitly requesting quiet motion can use lighter takes with the same coherent design.
 
 | Guest's moment | Starting point | Keep easy to use |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Build clear moments along the guest journey. For a full feature-rich invitation,
 | See the program or learn where to go | Let a thematic physical object unfold the program or open a useful wayfinding view | Native scroll, visible program times, address and route link |
 | Understand dress code or reply | Use staggered garment detail crops, or let a saved RSVP settle into a tasteful confirmation composition | Keep guidance in text, samples noninteractive unless they do something, and confirmation conditional on actual success |
 
-Plan smooth wheel scrolling for a rich desktop invitation, using the local Lenis adapter when compatible. Keep touch scrolling native, and use native scrolling for reduced motion or an already suitable project scroller. Start the scroller after opening. Maintain one animation frame owner and account for anchors, focus and scroll restoration. A guest who scrolls quickly, reverses direction or jumps to a section should see a coherent page. Alternate activity and stillness, and give presses immediate feedback. Use the local scroll recipes for background depth, photo progression or a thematic foreground. Essential content remains in normal flow.
+Provide smooth wheel scrolling for every invitation, using the local Lenis adapter when compatible. Keep touch scrolling native, and use native scrolling for reduced motion or an already suitable project scroller. Start the scroller after opening. Maintain one animation frame owner and account for anchors, focus and scroll restoration. A guest who scrolls quickly, reverses direction or jumps to a section should see a coherent page. Alternate activity and stillness, and give presses immediate feedback. Use the local scroll recipes for background depth, photo progression or a thematic foreground. Essential content remains in normal flow.
 
 ## Implementation and failure paths
 

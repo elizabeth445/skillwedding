@@ -7,14 +7,7 @@ export function openSealedLetter({ seal, flap, letter, clearance, lift = clearan
     timeline
       .addLabel('contact')
       .to(seal, { scale: 0.96, duration: 0.11, ease: 'power2.out' }, 'contact')
-      .to(seal, {
-        x: 10,
-        y: 7,
-        rotation: -8,
-        opacity: 0,
-        duration: 0.25,
-        ease: 'power2.in',
-      }, 'contact+=0.12')
+      .to(seal, { scale: 1, duration: 0.18, ease: 'power2.out' }, 'contact+=0.11')
       .addLabel('release', 'contact+=0.31')
       .to(flap, {
         rotationX: 172,
@@ -22,7 +15,7 @@ export function openSealedLetter({ seal, flap, letter, clearance, lift = clearan
         duration: 0.67,
         ease: 'power2.inOut',
       }, 'release')
-      .addLabel('letter', 'release+=0.53')
+      .addLabel('letter', 'release+=0.68')
       .to(letter, { y: -clearance, duration: 0.47, ease: 'power2.inOut' }, 'letter')
       .set(letter, { zIndex: 6 }, 'letter+=0.47')
       .to(letter, { y: -lift, duration: 0.34, ease: 'power2.out' }, 'letter+=0.47');

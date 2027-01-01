@@ -1,6 +1,6 @@
 # Owner's wedding invitation references
 
-Start with the [seven illustrated boards](wedding-design.md). These earlier written studies supplement them. It records thirteen owner-supplied mobile reference screenshots in supplied order. The multiple strips in the images represent successive views of a single narrative. Outer presentation titles, phone frames, social handles, shop credits and mockup backgrounds are outside the invitation. Reference images are for study. Work from these principles with original or authorized production assets.
+Start with the [sixteen illustrated boards](wedding-design.md). These earlier written studies supplement them. It records thirteen owner-supplied mobile reference screenshots in supplied order. The multiple strips in the images represent successive views of a single narrative. Outer presentation titles, phone frames, social handles, shop credits and mockup backgrounds are outside the invitation. Reference images are for study. Work from these principles with original or authorized production assets.
 
 ## Observations from all thirteen references
 

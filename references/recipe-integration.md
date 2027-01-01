@@ -10,7 +10,7 @@ The modules in `assets/motion` are original implementation recipes distributed w
 | Ticket tear, tag or invitation sleeve | `tearTicket` in `opening.js` | Body and stub aligned along the seam, separately authored torn edges and an opening composition |
 | Construction pieces, controlled objects, foliage | `separatePieces` in `opening.js` | A few recognizable pieces with contact shadows. Change paths for assembly or a subject-specific mechanism |
 | Paper flap and card | `liftLetter` in `opening.js` | Real flap hinge, pocket in front, letter behind. The card clears the pocket before its stacking order changes |
-| Real wax closure and a letter | `openSealedLetter` in [material-scenes.js](../assets/motion/material-scenes.js) | Prepared seal and matched flap faces. Calculate `clearance` and `lift` in CSS pixels for the actual card and pocket before playing |
+| Real wax closure and a letter | `openSealedLetter` in [material-scenes.js](../assets/motion/material-scenes.js) | Attach the seal inside the moving front face of the flap. Use backface visibility on each face and match the reverse lining. Calculate `clearance` and `lift` in CSS pixels for the actual card and pocket before playing |
 | Photographic album | `turnAlbumCover` in `material-scenes.js` | Matched cover faces, a stable spine and the revealed spread. Use a Y-rotated back face |
 | Fabric reveal | `drawCurtains` in `material-scenes.js` | A stable rail, independently posed fabric, and optional rear light. Fine-tune the shift to the actual folds |
 | Sleeve and printed portrait | `slidePhotoSleeve` in `material-scenes.js` | Static sleeve and supported lip. Give `clearance` enough distance for the photo to clear before its stacking order changes |

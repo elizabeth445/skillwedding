@@ -7,9 +7,13 @@ description: Design and build single-page invitations with a guest-triggered cin
 
 Talk to the owner in Russian. Default guest copy to Ukrainian. Use the event's names and voice. Invelisse is the skill name. Add a visible Invelisse wordmark, credit or other branding only when the owner explicitly requests it. Default to one invitation page without a conventional navigation bar, decorative overlines, filler labels or redundant instructions. Avoid U+2014 and U+2013 in authored work. Respect the brief and approved project preferences.
 
+## Every invitation
+
+Start with the [design and motion decisions](references/direction.md). Derive an original direction from the hosts and event before selecting references. Require a dedicated guest-triggered opening, smooth scrolling, two distinct scroll moments and a useful press interaction beyond opening. Verify the visible outcomes in Chrome.
+
 ## Wedding workflow
 
-For every wedding, first read the [visual guide](references/wedding-design.md). Inspect the selected PNG at full resolution with an image viewer before pitching. The guide routes seven actual boards to section layouts, typography, artwork and motion. Treat user-supplied project references as primary. Consult only relevant rows of the [earlier studies](references/owner-wedding-references.md) for additional ideas.
+For every wedding, first read the [visual guide](references/wedding-design.md). Inspect the selected PNG at full resolution with an image viewer before pitching. The guide routes sixteen actual boards to section layouts, typography, artwork and motion. Treat user-supplied project references as primary. Consult only relevant rows of the [earlier studies](references/owner-wedding-references.md) for additional ideas.
 
 Build and compare the entrance, hero and one demanding later section before expanding the design. Before first delivery run the [required comparison](references/quality-review.md#side-by-side-wedding-review) against actual Chrome captures. A functional test alone cannot pass visual review.
 
@@ -34,7 +38,7 @@ Build and compare the entrance, hero and one demanding later section before expa
 ## Production decisions
 
 - Keep each section's purpose and content complete. Show calendar, program, directions, practical guidance, RSVP and a personal close where applicable. Use supplied stories and facts. Avoid invented motivational copy, gym puns or unrelated scenes merely because the couple are trainers.
-- For rich invitations deliver a recognizable opening, two distinct scroll moments and one useful guest interaction. Interactive dress-code outfits, a prediction, photo exploration or program disclosure can fulfil the last role. Give standard buttons immediate press feedback too. Use [motion review](references/quality-review.md) before the first owner showing.
+- For all full invitations deliver a recognizable opening, two distinct scroll moments and one useful guest interaction. Interactive dress-code outfits, a prediction, photo exploration or program disclosure can fulfil the last role. Give standard buttons immediate press feedback too. Use [motion review](references/quality-review.md) before the first owner showing.
 - Use CSS perspective, separate art layers, shadows and GSAP for accessible depth effects. Keep Blender and custom 3D figurine modeling outside this workflow. Use the installed project stack and only the specific recipes needed. Apply `prefers-reduced-motion`, cleanup and keyboard equivalents throughout.
 - Choose typography from the brief and observed reference. For classic wedding stationery use a display serif, readable body type and restrained calligraphy where appropriate. Check the actual Ukrainian names and glyphs. Choose one coherent licensed functional icon family where needed, rendered as sharp raster exports. Keep core actions labeled and leave ornamental icons and arrows out.
 - The rules here and linked references are sufficient to proceed when another design skill is unavailable. When available, selectively consult premium-creative-director for concept, the official GSAP skills for implementation, and visual-qa-director for review. Use Hallmark, Unslop and Anti-Slop as targeted review references under the owner's brief. Never add a separate tool-specific approval round or generic theme system.
