@@ -1,6 +1,6 @@
 # Complete invitation by event
 
-Use the sequence below to scope a complete first desktop before code. It describes guest needs and a natural reading order. Combine or reorder content when the theme gives it a better place, and follow explicit exclusions in the brief. Resist adding decorative sections solely to increase the count. Keep factual requests focused on what guests actually need.
+Use the matching sequence to scope a complete one-page guest experience before code. Combine or reorder sections when that helps the guest, and take event-specific exclusions from the brief. Put the date and main action near the start, make the address or joining instructions easy to find, and give guests a clear end state after responding. For multiple venues, sessions or audiences, group related details in the same landing page. Keep source data in a single editable place.
 
 ## Wedding
 
@@ -24,9 +24,16 @@ Use the sequence below to scope a complete first desktop before code. It describ
 3. **Practical details.** For adults, use agreed dress code, guest entry instructions, gift notes or a program when useful. For children, prioritize adult accompaniment, pickup details, age guidance and food constraints where supplied. A gallery, ticket, interactive candle or illustrated character scene can support the theme if it serves the invitation.
 4. **RSVP and closing.** Ask for the guest or parent name, attendance and only the required party size, children or adults count, and dietary or other notes. Use the supplied deadline. Close in the celebrant's voice or with a warm sign-off from the family and an approved contact when needed.
 
+## Corporate event
+
+1. **Opening and invitation.** Show the event name, organizer, who is invited, purpose, date and primary registration action. Build the opening around a campaign object, brand material, venue or gesture appropriate to the event. Keep approved logos and brand styling when supplied.
+2. **Program and arrival.** List confirmed times and topics in a readable sequence. Include speakers or activities only if confirmed. Offer the confirmed venue, address, directions and access details, or the approved online entry and time zone. Make arrival windows, check-in requirements and separate sessions easy to distinguish.
+3. **Guest details.** Include the applicable dress code, access or accessibility guidance, check-in, transport, meal or language details. Use an approved point of contact for practical questions.
+4. **Registration and closing.** Collect only what the organizer needs, such as attendee name, attendance and session choice. Include the supplied deadline and any agreed capacity or eligibility rules. Show a clear result and next step. For an event that needs no form, use the approved joining or calendar action.
+
 ## Shared guest actions
 
 - Keep the card, date labels, timer if used and downloaded calendar entry aligned with one confirmed date and time source. Visual date treatments can vary between events. Verify the calendar payload and time zone using confirmed information, with no invented duration. Keep the event date available as plain, readable text even with a visual calendar.
 - Check that directions lead to the stated venue, with the address available even if the map fails. For online events, check joining instructions or confirmed links instead. Any unavailable venue or stream detail is an open item for review. An invented address, pretend destination or dead CTA cannot stand in for it.
-- Give every requested form labeled controls, understandable validation, a clear response state and an edit path where useful. Ask only for information the organizers will use. During the first local build, test the response safely with local data. Follow the development reference for live integrations.
+- Give every requested form labeled controls, understandable validation and a clear response state. Reveal extra fields only when relevant to the current answer, such as a meal choice for an attending guest. Let a failed submission keep useful input and offer a retry. Prevent duplicate sends during a pending request. Confirm success only once the response is saved, with a clear distinction between local test data and delivery to the organizer. Follow the development reference for live integrations.
 - For another event, choose the closest guest journey and adapt the program, logistics and response to that occasion. A full invitation answers who is inviting, what is happening, when and how to join, what guests need to know and how to respond. Keep the layout and component count flexible.

@@ -14,10 +14,10 @@
 
 ### Desktop acceptance pass before showing the site
 
-1. Load fresh in Chrome at a representative desktop size, ideally 1440 px wide. Run the [motion checks](#motion-checks-in-chrome). Scroll the whole page, compare it with the brief, and use the [design review](art-direction-and-motion.md#review-the-design) on real screenshots. Inspect type, crops and section composition at their actual sizes.
-2. Follow the guest journey through date, program, applicable guest guidance, directions or joining instructions and response. Check calendar data against the displayed event facts and the route against the stated venue. Where RSVP applies, exercise validation, attending, declining and the completion state using disposable local data. Exercise the online or prediction flow if present.
+1. Load fresh in Chrome at a representative desktop size, ideally 1440 px wide. Run the [motion checks](#motion-checks-in-chrome). Inspect the settled opening and full scroll against the agreed direction, including actual crops, readability, the primary action, date, venue and applicable details. Use the [design review](art-direction-and-motion.md#review-the-design) on real screenshots. Check browser errors and missing files that affect the scene or guest flow.
+2. Make a guest pass without relying on knowledge of the implementation. Find the date, program, applicable guest guidance, directions or joining instructions and response. Compare the calendar payload to displayed event facts and check where the route points. Where RSVP applies, exercise validation, attending, declining, pending, a forced local failure with retry, and the saved state using disposable local data. Check repeat submits and keyboard access. Exercise the online or prediction flow if present.
 3. Place a disposable Agentation annotation on the local desktop page, confirm it appears on the intended element and remove it. Open the production preview and confirm the toolbar and its assets are absent.
-4. Fix observed defects and repeat affected checks. Report the result as provisional if applicable guest actions, required motion checks or Agentation verification are still blocked.
+4. Fix observed defects in a batch and repeat the affected checks. Before asking for owner feedback, resolve visible breakage, generic motifs that clash with the agreed direction, overlapping text and missing guest actions. Report a provisional result when relevant information or verification is still blocked. Give the local URL, summarize what passed and group remaining decisions or genuinely useful refinements into at most three focused items. Keep a complete account of any blocked core flow.
 
 ### Motion checks in Chrome
 

@@ -21,7 +21,7 @@ Storyboard three beats before implementing. Establish the first image and action
 - **Construction or cars.** Join a small group of textured blocks around a date, or have an illustrated car roll in and tow the invitation into place. Give contact and settling a readable beat.
 - **Paper or no fixed theme.** Let a letter clear the flap before it passes in front, or let a photo crop open to reveal the hosts' names. Base the composition on the available portrait, stationery material or the event's typography.
 
-Use original or approved raster art, layered planes, CSS perspective and transforms. Match asset light and perspective, and keep separate the pieces that actually move. A short CSS sequence suits a small scene. Use a single GSAP timeline for tightly timed layers when it helps. Keep 3D modeling tools and custom render pipelines out of a standard invitation.
+Use original or approved raster art, layered planes, CSS perspective and transforms. Match asset light and perspective, and keep separate the pieces that actually move. A short CSS sequence suits a small scene. Use a single GSAP timeline for tightly timed layers when it helps. Use a short image sequence when surface deformation defines the effect and a small number of planes cannot sell it. Keep optional scene assets out of the path to readable content. Consult the [material reference library](effect-library.md) for a relevant mechanism and keep 3D modeling tools and custom render pipelines out of a standard invitation.
 
 Model the opening as ready, opening and open. Repeated activation during playback keeps one running sequence. An immediate skip and completed playback reach the same open state. Cancel pending motion and remove the departed overlay from pointer interaction and the tab order. After a guest-triggered open or skip, move focus to the revealed content. If assets or scripts fail or motion is reduced, provide immediate access to the readable invitation. A direct link to event details or RSVP should land at its target.
 
@@ -35,7 +35,7 @@ Model the opening as ready, opening and open. Repeated activation during playbac
 
 - Give primary buttons and interactive controls immediate visible press, focus and selected feedback where applicable. Use a brief surface or opacity change or a small press transform. Around 120 to 200 ms is a starting point for short visual transitions. Keep focus styling immediate and visible. Start the real action on activation and show loading, success or error as the action changes state.
 - For a dropdown or disclosure, update its semantic state and usability on activation. A short fade or shift may accompany the change. A quick second click must leave it in the latest requested state. Provide keyboard access and restore focus when closing a panel moves focus out of it. Use the same behavior on touch without depending on hover.
-- Keep informational dress-code swatches static as controls and animate their presentation only. Give them selection behavior only when the brief actually needs a choice.
+- Animate informational dress-code swatches as decoration. Keep button and selection behavior for choices the guest actually makes, such as attendance, a meal or an event session.
 
 ## Build and hand off
 
