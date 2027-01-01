@@ -4,7 +4,7 @@ Before design, map each applicable need to a named section, actual supplied fact
 
 ## Wedding
 
-For weddings with delegated direction, map the [owner's reference sequence and desktop translation](owner-wedding-references.md) to the actual guest needs below. Start from centered closed object, revealed names and personal welcome, date, location or program, practical details, RSVP and closing. Combine or reorder neighboring sections only when it makes the invitation easier to read. A calendar can be a week or full month, marked on the page. Keep the route, program times and form readily visible. Match wishes, dress code, guest chat and coordinator sections to confirmed needs and destinations.
+For weddings, use the [block compositions](wedding-design.md#page-sequence) alongside this content checklist. With delegated direction, map the [owner's reference sequence and desktop translation](owner-wedding-references.md) to the actual guest needs below. Start from centered closed object, revealed names and personal welcome, date, location or program, practical details, RSVP and closing. Combine or reorder neighboring sections only when it makes the invitation easier to read. A calendar can be a week or full month, marked on the page. Keep the route, program times and form readily visible. Match wishes, dress code, guest chat and coordinator sections to confirmed needs and destinations.
 
 | Guest need | First completed version |
 | --- | --- |
@@ -44,4 +44,3 @@ Give in-person venue details the same treatment as a wedding, including a select
 - Collect only relevant information. A decline hides meal, guest or other attendance-only fields when appropriate. Independent choices, such as prediction and attendance, have separate states.
 - Label controls and errors and preserve useful input on failure. Block duplicate writes while pending. Confirm success after the actual save and use honest copy about where the response went. For first local review with browser storage, state that the response was stored locally. Provide an edit path if requested or appropriate.
 - Test functional links, including routes and joining instructions against the real destination. Keep date and on-page text useful even when a calendar app, map or outside service is unavailable.
-

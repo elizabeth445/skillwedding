@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Сравнение приглашения</title>
+<style>
+body {margin:0;background:#22211f;color:#fff;font:16px system-ui}
+header {display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px}
+button {font:inherit;padding:6px 10px;border:0;border-radius:4px}
+button[aria-pressed=true] {background:#e7bf87}
+main {display:grid;grid-template-columns:1fr 1fr}
+section {overflow:auto;height:80vh;border:1px solid #555}
+img:not([hidden]) {display:block;width:100%}
+label {display:block;padding:10px}
+</style>
+<header></header>
+<main>
+<section><label>Образец <input type="range" min="100" max="350" value="100" aria-label="Масштаб образца"></label><img alt="Образец приглашения"></section>
+<section><label>Скриншот сайта <input type="file" accept="image/png,image/jpeg,image/webp"></label><img hidden alt="Скриншот из Chrome"></section>
+</main>
+<script>
+const [board, capture] = document.images
+const names = {lace:'Кружево',garden:'Сад',emerald:'Изумруд',blush:'Пудра',navy:'Синий конверт',velvet:'Бархат',aisle:'Церемония'}
+for (const [key, name] of Object.entries(names)) {
+  const button = document.createElement('button')
+  button.textContent = name
+  button.onclick = () => {
+    for (const item of document.querySelectorAll('button')) item.setAttribute('aria-pressed', item === button)
+    board.src = key + '.png'
+    board.parentElement.scrollTo(0,0)
+  }
+  document.querySelector('header').append(button)
+}
+document.querySelector('button').click()
+document.querySelector('[type=range]').oninput = event => board.style.width = event.target.value + '%'
+document.querySelector('[type=file]').onchange = event => {
+  const file = event.target.files[0]
+  if (!file) return
+  if (capture.src) URL.revokeObjectURL(capture.src)
+  capture.src = URL.createObjectURL(file)
+  capture.hidden = false
+  capture.parentElement.scrollTo(0,0)
+}
+</script>
+</html>
