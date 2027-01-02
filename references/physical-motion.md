@@ -1,0 +1,5 @@
+# physical motion
+
+Use the [mechanics module](../assets/motion/mechanics.js) and [interactive bench](../examples/motion-lab/mechanics.html) alongside the existing lab. Drive a wheel by signed displacement divided by rendered radius in radians. Measure radius after layout. Scrub backward to verify reversibility. For a swing, rotate around the hook, let longer strings lag and decay after a push. For a floating balloon, move the envelope first, suspend the basket below it and keep the anchor fixed. Air moves fabric at free hems, foliage at tips and petals along falling arcs with drag. A ribbon first loses tension at the knot. A sheet bends away from a supported edge. Use posed layers or a mesh for folds.
+
+Ground each landing with decreasing rebound and a tighter contact shadow. On touch use a single activation or scroll impulse. Bound the displacement by the smallest available clearance. Pause offscreen work, restore still poses on reduced motion, and dispose on navigation. Inspect peak velocity, stop, reversal and interrupted resize.

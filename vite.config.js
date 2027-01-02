@@ -4,6 +4,7 @@ export default {
   build: {
     rollupOptions: {
       input: {
+        mechanics: resolve(dir, 'mechanics.html'),
         lab: resolve(dir, 'index.html'),
         studio: resolve(dir, 'studio.html'),
       },

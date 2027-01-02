@@ -21,3 +21,12 @@ Run all [ten production stages](references/studio.md) in order. The following ro
 4. Build the [dedicated opening](references/entrance-production.md) first. Center the actual object and align its accessible trigger to the contact point. No date, city or skip label on the closed scene. Support Escape and reduced motion. Reveal a distinct hero.
 5. Use the [working catalog](references/lab.md), [motion contract](references/motion.md) and [integration guide](references/recipe-integration.md). Deliver smooth scroll, two different scroll events and a meaningful guest action beyond opening. Use [effect studies](references/effect-library.md) when a custom mechanism is needed. Ship only used code.
 6. Include development-only Agentation from first local run. In Google Chrome compare the opening, hero and hardest later section with actual references before expanding. Apply [visual review](references/quality-review.md) and [desktop acceptance](references/development-and-release.md#desktop-acceptance-pass-before-showing-the-site). Fix failures and recheck. Report the local link, evidence and gaps. Test tablet and phone after desktop approval unless instructed otherwise. Follow [release authorization](references/development-and-release.md#prepare-and-release-only-with-authorization). Editing this skill never authorizes publishing a guest site.
+
+## Scene decisions
+
+Use these checks inside the existing stages. Select examples by the actual brief.
+
+- At intake apply [reference extraction](references/reference-extraction.md) and [event lifecycle](references/event-lifecycle.md).
+- Before artwork reconcile [illustration direction](references/illustration-direction.md), [material library](references/material-library.md) and [asset articulation](references/asset-articulation.md). Use [floral composition](references/floral-composition.md) for botanicals.
+- Block the four opening frames with [cinematic transitions](references/cinematic-transitions.md). Plan [motion hierarchy](references/motion-hierarchy.md) and use [physical motion](references/physical-motion.md) for supported objects. For guest actions apply [interaction design](references/interaction-design.md).
+- Review [composition balance](references/composition-balance.md) at thumbnail and reading size and complete [premium review](references/premium-review.md) before delivery.
