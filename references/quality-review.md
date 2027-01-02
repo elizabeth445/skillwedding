@@ -1,5 +1,7 @@
 # Review the guest's actual experience
 
+Apply [scene acceptance](production.md) to every event. Use [the comparison tool](../assets/weddings/compare.html) with captures from the running guest project. The lab verifies motion primitives only.
+
 Use this after the full local desktop is implemented and before sharing it. The page must carry a complete invitation and observable interaction. Fix technical defects immediately. Treat aesthetic judgments as judgments backed by observed frames, never as invented scores.
 
 ## Scene and art

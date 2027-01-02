@@ -1,6 +1,6 @@
 # Opening mechanisms and material studies
 
-Use this as a way to think from subject to action. For a new theme, ask what the hosts handle, wear, make or remember; which part can be pressed, moved or opened; and how that change can deliver the hero. Invent a new mechanism when it fits better. Start with the runnable code and matching integration contract in [local recipes](recipe-integration.md). Use the world below to direct materials, perspective and movement. A reference URL alone is insufficient implementation guidance.
+Start with the [executable atlas](lab.md) and [scene checks](production.md). Use this as a way to think from subject to action. For a new theme, ask what the hosts handle, wear, make or remember; which part can be pressed, moved or opened; and how that change can deliver the hero. Invent a new mechanism when it fits better. Start with the runnable code and matching integration contract in [local recipes](recipe-integration.md). Use the world below to direct materials, perspective and movement. A reference URL alone is insufficient implementation guidance.
 
 | Example world | Press point → physical event → invitation |
 | --- | --- |

@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ru">
+<link rel="icon" href="data:,">
 <meta charset="utf-8">
 <title>Сравнение приглашения</title>
 <style>
@@ -19,7 +20,7 @@ label {display:block;padding:10px}
 </main>
 <script>
 const [board, capture] = document.images
-const names = {lace:'Кружево',garden:'Сад',emerald:'Изумруд',blush:'Пудра',navy:'Синий конверт',velvet:'Бархат',aisle:'Церемония',poppy:'Маки',daylight:'Дневной свет',ribbon:'Оливковая лента',journey:'Маршрут',satin:'Атлас',lake:'Озеро',wardrobe:'Образы',heirloom:'Камея',fresco:'Фреска'}
+const names = {lace:'Кружево',garden:'Сад',emerald:'Изумруд',blush:'Пудра',navy:'Синий конверт',velvet:'Бархат',aisle:'Церемония',poppy:'Маки',daylight:'Дневной свет',ribbon:'Оливковая лента',journey:'Маршрут',satin:'Атлас',lake:'Озеро',wardrobe:'Образы',heirloom:'Камея',fresco:'Фреска','palace': 'Дворец', 'chandelier': 'Люстра', 'jubilee': 'Юбилей', 'pearl': 'Жемчуг', 'forest': 'Лес', 'watercolor': 'Акварель', 'reveal': 'Сюрприз', 'teddy': 'Медвежонок', 'gingham': 'Клетка', 'bricks': 'Конструктор', 'magic': 'Свечи', 'pixel': 'Пиксели'}
 for (const [key, name] of Object.entries(names)) {
   const button = document.createElement('button')
   button.textContent = name

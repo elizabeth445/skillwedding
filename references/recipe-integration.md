@@ -1,6 +1,6 @@
 # Use the local motion code
 
-The modules in `assets/motion` are original implementation recipes distributed with this skill. Copy only the needed modules into the site's source and import them through the existing bundler. Use the project's compatible GSAP, Lenis and React versions and lockfile. The skill itself requires no runtime installation. These modules implement mechanics. The scene still needs approved event-specific art, contact points and composition.
+The modules in `assets/motion` are original implementation recipes distributed with this skill. Copy only the needed modules into the site's source and import them through the existing bundler. Use the project's compatible GSAP, Lenis and React versions and lockfile. Read instructions without installing anything. For demos and tests follow the [lab setup](lab.md). These modules implement mechanics. The scene still needs approved event-specific art, contact points and composition.
 
 ## Select by the visible result
 

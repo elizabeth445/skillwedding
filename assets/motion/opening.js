@@ -109,11 +109,11 @@ export function separatePieces({ pieces, distance = 110 }) {
   };
 }
 
-export function liftLetter({ flap, letter }) {
-  return timeline => {
-    timeline.to(flap, { rotationX: 178, transformOrigin: '50% 0%', duration: 0.7, ease: 'power2.inOut' });
-    timeline.to(letter, { yPercent: -108, duration: 0.95, ease: 'power2.inOut' }, 0.5);
-    timeline.set(letter, { zIndex: 4 });
-    timeline.to(letter, { yPercent: -55, scale: 1.08, duration: 0.6, ease: 'power2.out' });
-  };
+// Pocket and letter share the same unscaled offset parent. Keep the pocket above the letter.
+export function liftLetter({ flap, letter, pocket = flap }) {
+  return timeline => timeline
+    .to(flap, { rotationX: 178, transformOrigin: '50% 0%', duration: .7, ease: 'power2.inOut' })
+    .set(flap, { zIndex: 0 })
+    .to(letter, { y: () => -Math.max(0, letter.offsetTop + letter.offsetHeight - pocket.offsetTop + 12),
+      duration: .95, ease: 'power2.inOut' });
 }

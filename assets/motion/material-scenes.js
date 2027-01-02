@@ -17,8 +17,8 @@ export function openSealedLetter({ seal, flap, letter, clearance, lift = clearan
       }, 'release')
       .addLabel('letter', 'release+=0.68')
       .to(letter, { y: -clearance, duration: 0.47, ease: 'power2.inOut' }, 'letter')
-      .set(letter, { zIndex: 6 }, 'letter+=0.47')
-      .to(letter, { y: -lift, duration: 0.34, ease: 'power2.out' }, 'letter+=0.47');
+      .set(flap, { zIndex: 0 }, 'letter')
+      .to(letter, { y: -Math.max(clearance, lift), duration: 0.34, ease: 'power2.out' }, 'letter+=0.47');
   };
 }
 
@@ -51,7 +51,7 @@ export function slidePhotoSleeve({ photo, pullTab, clearance, lift = clearance +
       .to(pullTab, { y: -6, duration: 0.13, ease: 'power2.out' })
       .to([photo, pullTab], { y: -clearance, duration: 0.75, ease: 'power3.inOut' })
       .set(photo, { zIndex: 6 })
-      .to(photo, { y: -lift, rotation: 0, duration: 0.28, ease: 'power2.out' });
+      .to(photo, { y: -Math.max(clearance, lift), rotation: 0, duration: 0.28, ease: 'power2.out' });
   };
 }
 
