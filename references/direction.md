@@ -2,7 +2,7 @@
 
 ## Choose the story first
 
-Use the brief, host details, venue, age, supplied art and requested style. Sketch two genuinely different openings and page compositions internally. Pick the stronger fit and pitch it briefly before production. If style is explicitly undecided and the owner wants agreement, show two short options with colors, object, gesture and reveal and wait before generating art. Respect delegated choices.
+Use the brief, host details, venue, age, supplied art and requested style. Sketch three genuinely different openings and page compositions internally. Pick the strongest fit and pitch it briefly before production. If style is explicitly undecided and the owner wants agreement, show two short options with colors, object, gesture and reveal and wait before generating art. Respect delegated choices.
 
 Read the relevant event structure. Use boards to answer specific visual questions. Extract a principle such as how a fold connects photographs to a date. Invent the actual prop, silhouette, type hierarchy, image crops and transitions for this event. Never ship the boards, trace a layout or inherit their names, links or event facts. For other events use wedding boards only for relevant craft details.
 

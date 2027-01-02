@@ -2,7 +2,7 @@
 
 ## Before art
 
-Write a five-line production note in the project. Include the host fact, the guest task, the gesture, the material and the shot that ends it. If recent projects are available, compare opening silhouette, hero crop, type rhythm, transition and interaction. Change at least three when they repeat. If none exist, sketch two different compositions and keep the one with stronger ties to the brief. Changing hue, names or particles alone fails.
+Write a five-line production note in the project. Include the host fact, the guest task, the gesture, the material and the shot that ends it. If recent projects are available, compare opening silhouette, hero crop, type rhythm, transition and interaction. Change at least three when they repeat. If none exist, sketch three different compositions and keep the one with stronger ties to the brief. Changing hue, names or particles alone fails.
 
 Record each asset's source, permitted use, subject, crop, transparency, focal point, direction of light and mobile fallback. Test hero and controls with real names, longest address and missing photos. Reframe or commission missing material. Do not invent couple photographs, a venue or a story. A decorative strip from a mockup is never production art.
 

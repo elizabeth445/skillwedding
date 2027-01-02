@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+  <link rel="icon" href="data:," /><meta charset="utf-8" /><title>
+    Сцены и материалы
+  </title>
+  <style>
+    body {
+      margin: 0;
+      background: #f4eadd;
+      color: #521023;
+      text-align: center;
+      font: 22px Georgia;
+    }
+    section {
+      position: relative;
+      overflow: hidden;
+      height: 70vh;
+      display: grid;
+      place-content: center;
+    }
+    canvas {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    button {
+      font: inherit;
+      background: #fff5e5;
+      color: #451125;
+      padding: 14px 24px;
+      border: 1px solid;
+      cursor: pointer;
+      position: relative;
+    }
+    button[aria-pressed='true'] {
+      background: #501124;
+      color: white;
+    }
+    strong {
+      position: relative;
+      display: inline-block;
+      padding: 22px;
+      font-size: 74px;
+    }
+    #sample {
+      background: var(--c);
+      color: white;
+      padding: 70px 10vw;
+      font: italic 6vw Georgia;
+    }
+  </style>
+  <section>
+    <div id="sample"></div>
+    <canvas id="swipe"></canvas><canvas id="veil"></canvas
+    ><button id="play">Раздвинуть занавес</button>
+  </section>
+  <div id="colors">
+    <button data-color="#86132b">Гранат</button
+    ><button data-color="#265548">Хвоя</button
+    ><button data-color="#292946">Индиго</button>
+  </div>
+  <strong>18<canvas id="ink"></canvas></strong
+  ><button id="reply">Отметить дату</button>
+  <script type="module">
+    import {
+      motion,
+      velvet,
+      circleDate,
+      wardrobe,
+      foldReply,
+    } from '../../assets/motion/studio.js';
+    const $ = (s) => document.querySelector(s);
+    const v = velvet($('#veil'));
+    let cancel = () => {},
+      open = false;
+    $('#play').onclick = () => {
+      cancel();
+      open = !open;
+      $('#play').textContent = open ? 'Закрыть' : 'Раздвинуть занавес';
+      const start = +$('#veil').dataset.t || 0;
+      cancel = motion(1700, (p) => {
+        const t = start + (Number(open) - start) * p;
+        $('#veil').dataset.t = t;
+        if (v) v.render(t);
+        else $('#veil').style.background = open ? 'transparent' : '#591023';
+      });
+    };
+    const list = [...document.querySelectorAll('#colors button')];
+    wardrobe($('#swipe'), list, (i) => {
+      $('#sample').style.setProperty('--c', list[i].dataset.color);
+      $('#sample').textContent = list[i].textContent;
+    });
+    let stop = () => {};
+    $('#reply').onclick = () => {
+      stop();
+      stop = circleDate($('#ink'), '#95152c');
+      foldReply($('strong'));
+    };
+  </script>
+</html>

@@ -7,6 +7,10 @@ description: Design and build single-page invitations with a guest-triggered cin
 
 Speak Russian to the owner. Default guest copy to Ukrainian. Preserve the brief, supplied facts and approved decisions. Use one page without conventional navigation, vendor marks, overlines or redundant instructions. Avoid U+2014 and U+2013. Proceed on delegated creative choices. Group at most three material questions when essential details are missing.
 
+## Required production sequence
+
+Run all [ten production stages](references/studio.md) in order. The following routes supply details for those stages. Preserve a short decision and verification record.
+
 ## Route by brief
 
 1. Read [event structure](references/event-structures.md) and [direction](references/direction.md). Identify a fact unique to these hosts, a physical action and a guest decision. Define the opening, hero, two scroll beats, interaction and close. Reject concepts transferable unchanged to another host.

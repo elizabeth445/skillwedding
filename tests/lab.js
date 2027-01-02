@@ -15,6 +15,21 @@ try {
     if (m.type() === 'error' || m.type() === 'warning') errors.push(m.text());
   });
   const base = server.resolvedUrls.local[0];
+  await page.goto(base + 'examples/motion-lab/studio.html');
+  await page.waitForSelector('[aria-pressed=true]');
+  await page.click('#play');
+  await page.waitForFunction(
+    () => +document.querySelector('#veil').dataset.t === 1,
+  );
+  await page.click('#colors button:nth-child(2)');
+  await page.click('#colors button:last-child');
+  await page.waitForFunction(
+    () => document.querySelector('#sample').textContent === 'Индиго',
+  );
+  await page.click('#reply');
+  await page.waitForFunction(
+    () => document.querySelector('#ink').width === 240,
+  );
   await page.goto(base + 'assets/weddings/compare.html');
   assert.equal(await page.locator('header button').count(), 28);
   await page.evaluate(async () => {

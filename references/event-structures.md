@@ -1,5 +1,14 @@
 # Guest journeys by event
 
+## Default inventories
+
+Start with all applicable scenes. Adapt order and remove owner exclusions. Never add fictitious content to fill a quota.
+
+- Wedding: tactile entry, names and date, personal letter, meeting story, marked month, countdown, real venue and route, illustrated timeline, interactive looks, gallery, wishes, transport and lodging, guest response, contacts, emotional farewell, optional user-approved music.
+- Adult birthday: entry, portrait and age if shared, invitation, memories, party concept, calendar, clock, venue, programme, wardrobe, wishlist, quiz or wishes, attendance and dining, personal finale.
+- Child birthday: entry, name and age, child's message, story, adventure map, date and timer, location, activities, costume, optional mini-game, gifts, parent details, child and adult counts and allergies, finale.
+- Reveal: entry, hosts and question, letter, memories, optional prediction, real aggregate when available, date, countdown, route or stream, programme, clothing, wishes, gifts, attendance, family close. Prediction is independent of RSVP. Offer optional spoken greeting only by user gesture. A private online reveal can combine these into a short floral sequence without photos, travel, registry or attendance collection.
+
 Before design, map each applicable need to a named section, actual supplied facts and one clear guest action where needed. Typical sections may be combined if all their purposes remain apparent. Track missing facts as open items. Use invented details only for an explicitly fictional sample. Keep requested event copy, landing page behavior and calendar data tied to one editable source.
 
 ## Wedding
