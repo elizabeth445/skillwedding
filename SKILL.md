@@ -9,6 +9,8 @@ Speak Russian to the owner. Default guest copy to Ukrainian. Preserve the brief,
 
 ## Required production sequence
 
+Enforce [five evidence checks](references/evidence.md) at design and release. Require actual rendered comparisons and an independent critique. Use the family styling rules for reveals. Never claim an unverified pass.
+
 Run all [ten production stages](references/studio.md) in order. The following routes supply details for those stages. Preserve a short decision and verification record.
 
 ## Route by brief

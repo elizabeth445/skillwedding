@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "demo": "vite --host 127.0.0.1 --open /examples/motion-lab/",
-    "test": "node tests/lab.js",
+    "test": "node tests/review.mjs && node tests/lab.js",
     "build": "vite build examples/motion-lab --config vite.config.js"
   },
   "dependencies": {
