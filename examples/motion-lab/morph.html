@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Переходы предметов</title>
+  <style>
+    body {
+      max-width: 620px;
+      margin: 6vh auto;
+      padding: 1rem;
+      background: #faf5ee;
+      color: #44291d;
+      font: 18px system-ui;
+    }
+    main {
+      position: relative;
+      height: 300px;
+    }
+    main button {
+      position: absolute;
+      translate: -50% -50%;
+      border: 0;
+      border-radius: 50%;
+      aspect-ratio: 1;
+      background: radial-gradient(
+        circle at 32% 25%,
+        white,
+        var(--tone) 53%,
+        #694939
+      );
+      box-shadow: 0 7px 10px #5d342329;
+    }
+    input {
+      width: 100%;
+    }
+    button,
+    select {
+      font: inherit;
+      padding: 0.5rem;
+    }
+  </style>
+  <h1>Переходы предметов</h1>
+  <select aria-label="Механика">
+    <option>Разделение и выбор</option>
+    <option>Один предмет</option>
+  </select>
+  <main>
+    <button aria-label="Розовая бусина"></button
+    ><button aria-label="Голубая бусина"></button>
+  </main>
+  <input type="range" min="0" max="1000" value="0" aria-label="Ход перехода" />
+  <p>
+    Остановите движение в середине и выберите бусину или продолжите без выбора
+  </p>
+  <button id="play">К выбору</button>
+  <button id="end">К финалу</button>
+  <button id="reset">Сначала</button>
+  <script type="module">
+    import { morphPose, splitPose } from '../../assets/motion/morph.js';
+    import gsap from 'gsap';
+    const stage = document.querySelector('main');
+    const items = [...stage.children];
+    const slider = document.querySelector('input');
+    const mode = document.querySelector('select');
+    const reduce = matchMedia('(prefers-reduced-motion:reduce)');
+    let choice = null;
+    function draw() {
+      const w = stage.clientWidth,
+        p = slider.valueAsNumber / 1000;
+      const single = mode.selectedIndex === 1;
+      const start = { x: w / 2, y: 38, width: 38 },
+        finish = { x: w / 2, y: 258, width: 62 };
+      items.forEach((item, i) => {
+        const selected = choice === i;
+        const slot = {
+          x: w * (i ? 0.73 : 0.27),
+          y: 145,
+          width: Math.min(92, w * 0.32) * (selected ? 1.08 : 1),
+        };
+        const leaving = p > 0.6;
+        const stays = leaving && choice !== null && !selected;
+        const pose = stays
+          ? { ...slot, tint: 1 }
+          : single
+            ? morphPose(start, finish, p, 24)
+            : leaving
+              ? splitPose(finish, slot, (1 - p) / 0.4, 15)
+              : splitPose(start, slot, p / 0.4, 15);
+        item.hidden = single
+          ? i === 1
+          : leaving && choice !== null
+            ? false
+            : (p === 0 || p === 1) && i === 1;
+        item.disabled = single || p < 0.4 || p > 0.6;
+        item.setAttribute('aria-pressed', selected);
+        item.style.left = pose.x + 'px';
+        item.style.top = pose.y + 'px';
+        item.style.width = pose.width + 'px';
+        const tint = leaving && selected ? 1 : pose.tint;
+        item.style.setProperty(
+          '--tone',
+          'color-mix(in srgb,' +
+            (i ? '#799ebf' : '#c87d93') +
+            ' ' +
+            tint * 100 +
+            '%,#dfc197)',
+        );
+      });
+    }
+    items.forEach(
+      (item, i) =>
+        (item.onclick = () => {
+          choice = i;
+          draw();
+        }),
+    );
+    function stop() {
+      gsap.killTweensOf(slider);
+    }
+    function move(value) {
+      stop();
+      if (reduce.matches) {
+        slider.value = value;
+        draw();
+        return;
+      }
+      gsap.to(slider, {
+        value,
+        duration: 1.5,
+        ease: 'sine.inOut',
+        onUpdate: draw,
+      });
+    }
+    slider.oninput = () => {
+      stop();
+      draw();
+    };
+    document.querySelector('#play').onclick = () => move(500);
+    document.querySelector('#end').onclick = () => move(1000);
+    mode.onchange = document.querySelector('#reset').onclick = () => {
+      stop();
+      choice = null;
+      slider.value = 0;
+      draw();
+    };
+    window.onresize = draw;
+    window.onpagehide = stop;
+    reduce.onchange = () => {
+      stop();
+      draw();
+    };
+    draw();
+  </script>
+</html>

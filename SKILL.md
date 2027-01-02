@@ -30,3 +30,5 @@ Use these checks inside the existing stages. Select examples by the actual brief
 - Before artwork reconcile [illustration direction](references/illustration-direction.md), [material library](references/material-library.md) and [asset articulation](references/asset-articulation.md). Use [floral composition](references/floral-composition.md) for botanicals.
 - Block the four opening frames with [cinematic transitions](references/cinematic-transitions.md). Plan [motion hierarchy](references/motion-hierarchy.md) and use [physical motion](references/physical-motion.md) for supported objects. For guest actions apply [interaction design](references/interaction-design.md).
 - Review [composition balance](references/composition-balance.md) at thumbnail and reading size and complete [premium review](references/premium-review.md) before delivery.
+
+For an object that changes roles, joins a control, splits or reunites, apply [shared object transitions](references/object-morph.md) before staging. Use equal branches for guest decisions.

@@ -5,6 +5,7 @@ export default {
     rollupOptions: {
       input: {
         mechanics: resolve(dir, 'mechanics.html'),
+        morph: resolve(dir, 'morph.html'),
         lab: resolve(dir, 'index.html'),
         studio: resolve(dir, 'studio.html'),
       },
